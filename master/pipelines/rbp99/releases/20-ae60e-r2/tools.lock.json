@@ -1,0 +1,25 @@
+{
+  "python": "3.14.7",
+  "tools": {
+    "mmseqs": {
+      "file": "mmseqs",
+      "version": "ae60ef6964f3de689139bcfe290d9fad18f70b06",
+      "probe": "version",
+      "sha256": "7705bac5348f6338b94e6ebf781e425943ada0f4cde7c61268fa300b4ad541d5",
+      "release": "20-ae60e"
+    },
+    "mafft": {
+      "file": "mafft",
+      "version": "7.526",
+      "probe": "--version",
+      "sha256": "8b4820c9b6cef9cdba514aab0a1d6f6b2ea5bc9d4934dc5fe132fc37f0652ec3"
+    },
+    "iqtree": {
+      "file": "iqtree3",
+      "version": "3.1.4",
+      "probe": "--version",
+      "sha256": "c5bc5423664cde56253cf58c8c07dfce86fec8177daf55c50d799e275d0b7a9f"
+    }
+  },
+  "environment_sha256": "606de3e95830e7d0e797dbea417fcd3f9f271763bb1ad3885f3d96098b699d38"
+}

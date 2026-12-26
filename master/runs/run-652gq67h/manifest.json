@@ -1,0 +1,32 @@
+{
+  "qc": {
+    "alignment_width": 1366,
+    "blank": 254,
+    "clusters": 153,
+    "labelled_internal": 150,
+    "model": "Q.YEAST+F+I+R4",
+    "records": 633,
+    "representatives": 153,
+    "tree_leaves": 153,
+    "trial_width_match": true,
+    "unlabelled_internal": 0
+  },
+  "sha256": {
+    "align.exit.json": "be3f729470a6abf10af6dcb9056f77e8942e9feb49bd5090ac590d5bcc640f0b",
+    "align.start.json": "2efa43cbe36d954171ed7f313ed07e5e54b0739653e2ae5599b65550cc5ac56b",
+    "aligned.faa": "78b988783810aa46b2937b024c4b04db43bf5260699d37af550a84640ceefb3f",
+    "cluster.exit.json": "365366fc240b77053f910c5b1643896598124f67feacc0795b1d23fb6cc0340a",
+    "cluster.start.json": "4bc968ca87e973f6b8db2c1ee817716c4917c9d0da1016a67291d32b4e9aea84",
+    "context.json": "998ea7d9086fcd7272f1d8f308c4ce724b2fd548cacfd15557b63ebc5276ed1e",
+    "groups_cluster.tsv": "a663aff9ca12113604aa4ddbdd314c2cb8f99f53778c6f26c680caf716f24b8d",
+    "groups_rep_seq.fasta": "033f3ed7282b45dda7efef531d82271d171e633bab1c5b3349de5ff63a74f862",
+    "infer.exit.json": "5f2ac99cd6f0abeb352ac52d5752a1c5e45b91f42857c11d86b0ca0a7814c001",
+    "infer.start.json": "9328a7ff1454793379ac0c3489b1b607505ad3240c8bedef13362ac8681641a7",
+    "missing.txt": "a31bba863db997be03ed38ceed2c63da245b994aab35fa8d6b89bfb840c5fa80",
+    "primary.faa": "f2df1693a59decb03bed71300a80f71f4f13711a4b9a6954998fc2e2b1c9f4a7",
+    "representatives.faa": "6f5d4554c4cf4fc70380509aad1bbeadc77b769de16ce4e4c0577d1f17402e3d",
+    "tree.iqtree": "773d2dd4d305745a4bf66b5e5c8d37bba78a1628c2b706f9ed1bdf278fc1c97b",
+    "tree.log": "2f991626f2145a4bebc330c25f3c998541be0a6f1dffc6a28b1d70ea30f76f25",
+    "tree.treefile": "33f6f4795b6aa715b81d713b3ebbfb9c9681dcb9e7ecebdef80cc6778b0c79a0"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "python": "3.14.7",
+  "tools": {
+    "mmseqs": {
+      "file": "mmseqs",
+      "version": "18.8cc5c",
+      "probe": "version",
+      "sha256": "44afaca1d6d8a4c7709177782aa37203cd52651563c778d75f9ae2ee98bed635"
+    },
+    "mafft": {
+      "file": "mafft",
+      "version": "7.526",
+      "probe": "--version",
+      "sha256": null
+    },
+    "iqtree": {
+      "file": "iqtree3",
+      "version": "3.1.4",
+      "probe": "--version",
+      "sha256": null
+    }
+  }
+}
