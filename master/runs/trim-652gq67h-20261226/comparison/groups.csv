@@ -1,0 +1,109 @@
+field,label,tree,n,topology,largest_pure,edges,dual
+Cluster_primary,phi11,old,102,intact,102,H487=100/100,1
+Cluster_primary,phi11,projected,44,intact,44,H487=100/100,
+Cluster_primary,phi11,raw,44,intact,44,U104=99.9/100,1
+Cluster_primary,phi11,trim,44,intact,44,T104=99.6/100,1
+Cluster_primary,phi12,old,81,intact,81,H567=100/100,1
+Cluster_primary,phi12,projected,5,intact,5,H563=87.4/91;H567=100/100,
+Cluster_primary,phi12,raw,5,intact,5,U108=100/100,1
+Cluster_primary,phi12,trim,5,intact,5,T108=100/100,1
+Cluster_primary,phi13,old,60,intact,60,H385=100/100,1
+Cluster_primary,phi13,projected,11,intact,11,H374=76/64;H382=74.2/35;H384=32.3/35;H385=100/100,
+Cluster_primary,phi13,raw,11,intact,11,U010=100/100,1
+Cluster_primary,phi13,trim,11,intact,11,T010=100/100,1
+Cluster_primary,phiBS1,old,6,intact,6,H323=100/100,1
+Cluster_primary,phiBS1,projected,5,intact,5,H323=100/100,
+Cluster_primary,phiBS1,raw,5,intact,5,U034=100/100,1
+Cluster_primary,phiBS1,trim,5,intact,5,T050=100/100,1
+Cluster_primary,phiCSA13,old,5,intact,5,H573=99.2/100,1
+Cluster_primary,phiCSA13,projected,5,intact,5,H573=99.2/100,
+Cluster_primary,phiCSA13,raw,5,intact,5,U114=99.6/100,1
+Cluster_primary,phiCSA13,trim,5,intact,5,T114=99.8/99,1
+Cluster_primary,phiK - outlier,old,2,intact,2,H264=100/97,1
+Cluster_primary,phiK - outlier,projected,2,intact,2,H264=100/97,
+Cluster_primary,phiK - outlier,raw,2,intact,2,U055=100/100,1
+Cluster_primary,phiK - outlier,trim,2,intact,2,T028=99.9/100,1
+Cluster_primary,phiK - subgroup a,old,143,intact,143,H153=89.9/98,1
+Cluster_primary,phiK - subgroup a,projected,7,intact,7,H153=89.9/98,
+Cluster_primary,phiK - subgroup a,raw,7,intact,7,U020=98.3/98,1
+Cluster_primary,phiK - subgroup a,trim,7,intact,7,T020=93.4/99,1
+Cluster_primary,phiK - subgroup b,old,45,split,25,,
+Cluster_primary,phiK - subgroup b,projected,5,split,2,,
+Cluster_primary,phiK - subgroup b,raw,5,split,2,,
+Cluster_primary,phiK - subgroup b,trim,5,split,1,,
+Cluster_primary,phiK - subgroup c,old,34,split,33,,
+Cluster_primary,phiK - subgroup c,projected,3,split,2,,
+Cluster_primary,phiK - subgroup c,raw,3,split,1,,
+Cluster_primary,phiK - subgroup c,trim,3,split,2,,
+Cluster_primary,phiK - subgroup d,old,12,intact,12,H166=100/100,1
+Cluster_primary,phiK - subgroup d,projected,5,intact,5,H166=100/100;H167=81.3/74,
+Cluster_primary,phiK - subgroup d,raw,5,intact,5,U014=100/100,1
+Cluster_primary,phiK - subgroup d,trim,5,intact,5,T014=100/100,1
+Cluster_primary,phiK - subgroup e,old,26,split,19,,
+Cluster_primary,phiK - subgroup e,projected,12,split,7,,
+Cluster_primary,phiK - subgroup e,raw,12,split,7,,
+Cluster_primary,phiK - subgroup e,trim,12,split,7,,
+Cluster_primary,phiK - subgroup f,old,6,intact,6,H244=99.9/100,1
+Cluster_primary,phiK - subgroup f,projected,3,intact,3,H244=99.9/100,
+Cluster_primary,phiK - subgroup f,raw,3,intact,3,U044=96/100,1
+Cluster_primary,phiK - subgroup f,trim,3,intact,3,T044=99.7/100,1
+Cluster_primary,phiP68,old,59,split,58,,
+Cluster_primary,phiP68,projected,38,split,37,,
+Cluster_primary,phiP68,raw,38,split,37,,
+Cluster_primary,phiP68,trim,38,split,37,,
+Cluster_primary,phiRemus,old,52,intact,52,H318=100/100,1
+Cluster_primary,phiRemus,projected,8,intact,8,H313=28.4/5;H318=100/100,
+Cluster_primary,phiRemus,raw,8,intact,8,U041=100/100,1
+Cluster_primary,phiRemus,trim,8,intact,8,T057=100/100,1
+Binding_group_primary,not tested,old,8,split,6,,
+Binding_group_primary,not tested,projected,5,split,3,,
+Binding_group_primary,not tested,raw,5,split,3,,
+Binding_group_primary,not tested,trim,5,split,3,,
+Binding_group_primary,phi11,old,102,intact,102,H487=100/100,1
+Binding_group_primary,phi11,projected,44,intact,44,H487=100/100,
+Binding_group_primary,phi11,raw,44,intact,44,U104=99.9/100,1
+Binding_group_primary,phi11,trim,44,intact,44,T104=99.6/100,1
+Binding_group_primary,phi12,old,81,intact,81,H567=100/100,1
+Binding_group_primary,phi12,projected,5,intact,5,H563=87.4/91;H567=100/100,
+Binding_group_primary,phi12,raw,5,intact,5,U108=100/100,1
+Binding_group_primary,phi12,trim,5,intact,5,T108=100/100,1
+Binding_group_primary,phi13,old,60,intact,60,H385=100/100,1
+Binding_group_primary,phi13,projected,11,intact,11,H374=76/64;H382=74.2/35;H384=32.3/35;H385=100/100,
+Binding_group_primary,phi13,raw,11,intact,11,U010=100/100,1
+Binding_group_primary,phi13,trim,11,intact,11,T010=100/100,1
+Binding_group_primary,phiBS1,old,6,intact,6,H323=100/100,1
+Binding_group_primary,phiBS1,projected,5,intact,5,H323=100/100,
+Binding_group_primary,phiBS1,raw,5,intact,5,U034=100/100,1
+Binding_group_primary,phiBS1,trim,5,intact,5,T050=100/100,1
+Binding_group_primary,phiCSA13,old,5,intact,5,H573=99.2/100,1
+Binding_group_primary,phiCSA13,projected,5,intact,5,H573=99.2/100,
+Binding_group_primary,phiCSA13,raw,5,intact,5,U114=99.6/100,1
+Binding_group_primary,phiCSA13,trim,5,intact,5,T114=99.8/99,1
+Binding_group_primary,phiK,old,143,intact,143,H153=89.9/98,1
+Binding_group_primary,phiK,projected,7,intact,7,H153=89.9/98,
+Binding_group_primary,phiK,raw,7,intact,7,U020=98.3/98,1
+Binding_group_primary,phiK,trim,7,intact,7,T020=93.4/99,1
+Binding_group_primary,phiP68,old,59,split,58,,
+Binding_group_primary,phiP68,projected,38,split,37,,
+Binding_group_primary,phiP68,raw,38,split,37,,
+Binding_group_primary,phiP68,trim,38,split,37,,
+Binding_group_primary,phiPG2021-10,old,12,intact,12,H166=100/100,1
+Binding_group_primary,phiPG2021-10,projected,5,intact,5,H166=100/100;H167=81.3/74,
+Binding_group_primary,phiPG2021-10,raw,5,intact,5,U014=100/100,1
+Binding_group_primary,phiPG2021-10,trim,5,intact,5,T014=100/100,1
+Binding_group_primary,phiPG2021-17,old,26,split,19,,
+Binding_group_primary,phiPG2021-17,projected,12,split,7,,
+Binding_group_primary,phiPG2021-17,raw,12,split,7,,
+Binding_group_primary,phiPG2021-17,trim,12,split,7,,
+Binding_group_primary,phiRemus,old,52,intact,52,H318=100/100,1
+Binding_group_primary,phiRemus,projected,8,intact,8,H313=28.4/5;H318=100/100,
+Binding_group_primary,phiRemus,raw,8,intact,8,U041=100/100,1
+Binding_group_primary,phiRemus,trim,8,intact,8,T057=100/100,1
+Binding_group_primary,phiSA012,old,34,split,33,,
+Binding_group_primary,phiSA012,projected,3,split,2,,
+Binding_group_primary,phiSA012,raw,3,split,1,,
+Binding_group_primary,phiSA012,trim,3,split,2,,
+Binding_group_primary,phiStab20,old,45,split,25,,
+Binding_group_primary,phiStab20,projected,5,split,2,,
+Binding_group_primary,phiStab20,raw,5,split,2,,
+Binding_group_primary,phiStab20,trim,5,split,1,,

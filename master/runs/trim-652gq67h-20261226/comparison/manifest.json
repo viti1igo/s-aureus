@@ -1,0 +1,108 @@
+{
+  "command": [
+    "/opt/homebrew/Cellar/micromamba/2.10.0_2/envs/pharokka/bin/python",
+    "-I",
+    "-B",
+    "code/compare.py",
+    "master",
+    "trim-652gq67h-20261226"
+  ],
+  "inputs": {
+    "excel": [
+      "final_PhARIS_results.xlsx",
+      "500b2624375098e87b092c90c2a6d465a613ccbbef85003a6f09e7b800d9bda6"
+    ],
+    "map": [
+      "rbp99-runs/trim-652gq67h-20261226/columns.txt",
+      "dc8f42d0285fa585df52eac7f2daaf8fe42775f6072bc21a74b77a57636c8f31"
+    ],
+    "old_aln": [
+      "III. Data Analysis/Clustering and tree/IQ-TREEE for primary RBP PhARIS result/primary_RBP.aln.fasta",
+      "fb5d1dc0795fb044c1ced1d7c183ac0ff6e8942787dc16a05044ed60d89c6766"
+    ],
+    "old_log": [
+      "III. Data Analysis/Clustering and tree/IQ-TREEE for primary RBP PhARIS result/rbp_support.log",
+      "2a69fa2e51bc427d6115dd08487abf0ac60efe6b7ba20706a770357c094d4511"
+    ],
+    "old_report": [
+      "III. Data Analysis/Clustering and tree/IQ-TREEE for primary RBP PhARIS result/rbp_support.iqtree",
+      "9ab822153bc376fe80fa6630d29f01e9f17205c607788073421e09cd05f3cd72"
+    ],
+    "old_tree": [
+      "III. Data Analysis/Clustering and tree/IQ-TREEE for primary RBP PhARIS result/rbp_support.treefile",
+      "7d02b4b27e3a243d4fad55d3acd91146b765b05996494462b96647c4b2c9f160"
+    ],
+    "raw_aln": [
+      "rbp99-runs/run-652gq67h/aligned.faa",
+      "78b988783810aa46b2937b024c4b04db43bf5260699d37af550a84640ceefb3f"
+    ],
+    "raw_log": [
+      "rbp99-runs/run-652gq67h/tree.log",
+      "2f991626f2145a4bebc330c25f3c998541be0a6f1dffc6a28b1d70ea30f76f25"
+    ],
+    "raw_report": [
+      "rbp99-runs/run-652gq67h/tree.iqtree",
+      "773d2dd4d305745a4bf66b5e5c8d37bba78a1628c2b706f9ed1bdf278fc1c97b"
+    ],
+    "raw_tree": [
+      "rbp99-runs/run-652gq67h/tree.treefile",
+      "33f6f4795b6aa715b81d713b3ebbfb9c9681dcb9e7ecebdef80cc6778b0c79a0"
+    ],
+    "reps": [
+      "rbp99-runs/run-652gq67h/representatives.faa",
+      "6f5d4554c4cf4fc70380509aad1bbeadc77b769de16ce4e4c0577d1f17402e3d"
+    ],
+    "trim_aln": [
+      "rbp99-runs/trim-652gq67h-20261226/trimmed.faa",
+      "f5a763ceac6650c196eecddd7d51fd7487f65bde823c0f0a6472d1238249b029"
+    ],
+    "trim_log": [
+      "rbp99-runs/trim-652gq67h-20261226/tree.log",
+      "605bab506a4e9cfcc6c3c352ecf8e8c552ae64a976bccc47d447658f38f55cb7"
+    ],
+    "trim_report": [
+      "rbp99-runs/trim-652gq67h-20261226/tree.iqtree",
+      "68193a8b378846da84dafa87ac84de48279d5c8d53c6c040012fefbf4057b388"
+    ],
+    "trim_tree": [
+      "rbp99-runs/trim-652gq67h-20261226/tree.treefile",
+      "01521b38b4f2547dd48c13b28b0c0d473e34061376258cfdd523976a4f18c0e4"
+    ]
+  },
+  "outputs": {
+    "edges.csv": "04d896f2f291c94cd92a2c5ab84ae1c3377657d854bac41730697e03980725ff",
+    "groups.csv": "bbefe23469ea6f91283fe67b72c18254c422c9f342f210f96e6f32a33114bae5",
+    "groups.pdf": "1ca33c2b60cb2c8933e1bcb0eb5d03250fc77cb70054bd833e6915ed67a385a7",
+    "groups.png": "fbc22f043b39f8b9dcca95e0d681493a43532813a8a03e1b7fb099d144b88be7",
+    "matched.csv": "91a5100edf5a5e3dd546c218547d58f06ea6b1bf2e0c7272a61d8804f07b072e",
+    "old.svg": "3b7ecc6cb2f828497f448be1af59f0e565e0ef352baa68190682b138e192ad13",
+    "raw.svg": "cde42719620b3893027a7fab42ed482a97d77b4fbc7b3460623813f0d60417d5",
+    "support.csv": "94de6270886ec114d803b844beaeb9269cbc97e69e49f0bb28178838b6ef9e8f",
+    "support.pdf": "18cb8276fa78535aaa66146edf9b56d55a782a5b1fd83a542446e47522bdcd7e",
+    "support.png": "cae4a3cea823f8bea94d3043159000900475fcf4d7d82c1a93eb541cdf8e22bd",
+    "tip_labels.csv": "f0bf36031fa9df44278d867e94309d62abebc2c4316e4f8c51e2e33ff9363834",
+    "trim.svg": "550fb822e733aba18a2c12fd3926a1c1dc6b840d270164f6d3385907e8d14320"
+  },
+  "packages": {
+    "biopython": "1.88",
+    "contourpy": "1.4.0",
+    "cycler": "0.12.1",
+    "fonttools": "4.68.0",
+    "kiwisolver": "1.5.1",
+    "matplotlib": "3.10.9",
+    "numpy": "2.5.4",
+    "packaging": "26.3",
+    "pillow": "13.0.0",
+    "pyparsing": "3.3.3",
+    "python-dateutil": "4.0.0",
+    "six": "1.17.0"
+  },
+  "python": "3.13.18",
+  "scripts": {
+    "compare.py": "3308564c5cca8f700deffd002945e42b89510034f226b351e2b1a802737a0bfc",
+    "figures.py": "f056503064e45d45897d36fd51173a642507fb827beb17e09873529ec021a8b2",
+    "sources.json": "93742f8174dc8137750b0955bbf9679a53858b8c3a84c7a86024415d4f9f72cc",
+    "test_compare.py": "57b9ac393a52a0f372c4519ded455f5cc829b1b6bd2f97508e46c51bb60b29bf"
+  },
+  "timestamp": "2026-12-26T14:49:03.685416+00:00"
+}

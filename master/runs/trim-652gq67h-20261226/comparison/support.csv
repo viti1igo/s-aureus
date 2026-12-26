@@ -1,0 +1,4 @@
+tree,leaves,width,internal,labelled,missing,sh_median,sh_mean,uf_median,uf_mean,sh80,uf95,both,both_pct,model,seed,gap_over50,gap_pct,composition_fail,near_zero,short_cutoff,saturation_warning,last_correlation,nonconvergence_warning
+old,633,1332,630,361,269,82.6,60.958171745152356,86.0,74.14127423822714,194,136,114,31.57894736842105,JTT+F+R4,314745,575,55.53,62,103,0.0008,0,0.919,1
+raw,153,1366,150,150,0,90.75,81.23266666666667,79.0,75.53333333333333,105,56,52,34.666666666666664,Q.YEAST+F+I+R4,20261226,144,56.61,46,7,0.0007,1,0.998,0
+trim,153,696,150,150,0,89.1,78.512,88.0,79.48,96,57,50,33.333333333333336,Q.YEAST+I+R4,20261226,9,30.79,28,8,0.0014,1,0.992,0

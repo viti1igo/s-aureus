@@ -1,0 +1,634 @@
+accession,Cluster_primary,Binding_group_primary,retained
+AB626963.1,phiP68,phiP68,1
+AP018375.1,phiK - subgroup b,phiStab20,0
+AY176327.1,phiK - subgroup a,phiK,0
+CP062422.1,phi11,phi11,0
+CP062426.1,phi13,phi13,0
+CP062427.1,phi11,phi11,0
+CP062430.1,phi13,phi13,0
+CP062442.1,phi12,phi12,0
+CP062444.1,phi12,phi12,0
+CP062445.1,phi13,phi13,0
+CP062447.1,phi13,phi13,1
+CP062451.1,phi11,phi11,1
+CP062454.1,phi11,phi11,1
+CP062457.1,phi13,phi13,0
+CP062461.1,phi12,phi12,0
+CP062462.1,phi11,phi11,1
+KJ206560.1,phiK - subgroup a,phiK,0
+KJ206561.1,phiK - subgroup a,phiK,0
+KJ206562.1,phiK - subgroup a,phiK,0
+KJ206563.2,phiK - subgroup a,phiK,0
+KP209285.1,phi11,phi11,0
+KR709302.1,phi11,phi11,1
+KR709303.1,phi11,phi11,0
+KX011028.1,phiK - subgroup d,phiPG2021-10,1
+KX356061.1,phiRemus,phiRemus,0
+KX356062.1,phiP68,phiP68,1
+KX356063.1,phiK - subgroup c,phiSA012,1
+KX356064.1,phiK - subgroup c,phiSA012,0
+KX356065.1,phiK - subgroup c,phiSA012,0
+KX356066.1,phiK - subgroup c,phiSA012,0
+KX356067.1,phiK - subgroup c,phiSA012,0
+KX532239.1,phiRemus,phiRemus,0
+KY000085.1,phiP68,phiP68,0
+KY581279.1,phiK - subgroup a,phiK,0
+KY653125.1,phi13,phi13,0
+KY779848.1,phiRemus,phiRemus,0
+KY779849.1,phiK - subgroup a,phiK,0
+KY794641.1,phiK - subgroup a,phiK,0
+KY794642.1,phiK - subgroup e,phiPG2021-17,0
+KY794643.1,phiK - subgroup e,phiPG2021-17,1
+LC557520.1,phiBS1,phiBS1,1
+LC574321.1,phiK - subgroup b,phiStab20,0
+LC648442.1,phiK - subgroup f,not tested,1
+LC709172.1,phiP68,phiP68,0
+LC779550.1,phi12,phi12,0
+MF001365.1,phiK - subgroup c,phiSA012,0
+MF001367.1,phiCSA13,phiCSA13,1
+MF398190.1,phiK - subgroup a,phiK,0
+MF405094.1,phiK - subgroup a,phiK,0
+MF580410.1,phi12,phi12,0
+MG029512.1,phi13,phi13,0
+MG029513.1,phi12,phi12,0
+MG029515.1,phi12,phi12,0
+MG029516.1,phi12,phi12,0
+MG029517.1,phi12,phi12,0
+MG557618.1,phiK - subgroup c,phiSA012,0
+MG656408.1,phiK - subgroup a,phiK,0
+MG721208.1,phiK - subgroup c,phiSA012,0
+MG766219.2,phiP68,phiP68,0
+MH107769.1,phiK - subgroup a,phiK,0
+MH136584.1,phiK - subgroup a,phiK,0
+MH159197.1,phiK - subgroup c,phiSA012,0
+MH321492.1,phi11,phi11,0
+MH401414.1,phi13,phi13,0
+MH401415.1,phi13,phi13,0
+MH844528.1,phiK - subgroup a,phiK,0
+MH844529.1,phiK - subgroup a,phiK,0
+MK250904.1,phiK - subgroup c,phiSA012,0
+MK331930.1,phiK - subgroup a,phiK,0
+MK331931.1,phiK - subgroup a,phiK,0
+MK417516.1,phiK - subgroup a,phiK,1
+MK584893.1,phiK - subgroup a,phiK,0
+MK656892.1,phiK - subgroup a,phiK,0
+MK764384.1,phiP68,phiP68,0
+MK801680.1,phi12,phi12,0
+MK801683.1,phi11,phi11,0
+MK903033.1,phiP68,phiP68,0
+MK922546.1,phiP68,phiP68,0
+MK922547.1,phiP68,phiP68,0
+MK922548.1,phiP68,phiP68,0
+MK936475.1,phiP68,phiP68,0
+MK940809.1,phi12,phi12,0
+MN045228.1,phiK - subgroup a,phiK,0
+MN091625.1,phiK - outlier,not tested,1
+MN150710.1,phiP68,phiP68,0
+MN304941.1,phiK - subgroup c,phiSA012,0
+MN336261.1,phiK - subgroup a,phiK,0
+MN336262.1,phiK - subgroup a,phiK,0
+MN336263.1,phiK - subgroup a,phiK,0
+MN539736.1,phiK - subgroup a,phiK,0
+MN539737.1,phiK - subgroup a,phiK,0
+MN539738.1,phiK - subgroup a,phiK,0
+MT080582.1,phiK - subgroup e,phiPG2021-17,0
+MT080583.1,phiK - subgroup e,phiPG2021-17,0
+MT080584.1,phiRemus,phiRemus,0
+MT080585.1,phiK - subgroup b,phiStab20,0
+MT080586.1,phiK - subgroup e,phiPG2021-17,0
+MT080587.1,phiRemus,phiRemus,0
+MT080588.1,phiRemus,phiRemus,0
+MT080589.1,phiK - subgroup b,phiStab20,0
+MT080590.1,phiRemus,phiRemus,1
+MT080591.1,phiK - subgroup b,phiStab20,0
+MT080592.1,phiK - subgroup e,phiPG2021-17,0
+MT080593.1,phiK - subgroup f,not tested,0
+MT080594.1,phiK - subgroup e,phiPG2021-17,1
+MT080595.1,phiRemus,phiRemus,0
+MT080596.1,phiK - subgroup f,not tested,1
+MT080597.1,phiK - subgroup e,phiPG2021-17,0
+MT080598.1,phiK - subgroup e,phiPG2021-17,0
+MT080599.1,phiK - subgroup e,phiPG2021-17,0
+MT080600.1,phiK - subgroup a,phiK,0
+MT080601.1,phiK - subgroup b,phiStab20,0
+MT080602.1,phiK - subgroup a,phiK,0
+MT080603.1,phiK - subgroup e,phiPG2021-17,1
+MT226657.1,phiK - subgroup a,phiK,0
+MT338525.1,phiK - subgroup a,phiK,0
+MT366568.1,phi12,phi12,1
+MT411892.1,phiK - subgroup b,phiStab20,0
+MT554104.1,phiK - subgroup c,phiSA012,0
+MT786458.1,phiK - subgroup c,phiSA012,0
+MT787017.1,phiK - subgroup e,phiPG2021-17,1
+MT899504.1,phi12,phi12,0
+MT926124.1,phiP68,phiP68,1
+MW147366.1,phi13,phi13,0
+MW192778.1,phi13,phi13,0
+MW238767.1,phi11,phi11,0
+MW286254.1,phiP68,phiP68,1
+MW363798.1,phiRemus,phiRemus,0
+MW460250.1,phiK - subgroup a,phiK,0
+MW528836.1,phiK - subgroup a,phiK,0
+MW546064.1,phiK - subgroup a,phiK,0
+MW546065.1,phiK - subgroup a,phiK,0
+MW546066.1,phiK - subgroup a,phiK,0
+MW546067.1,phiK - subgroup a,phiK,0
+MW546068.1,phiK - subgroup a,phiK,0
+MW546069.1,phiK - subgroup a,phiK,0
+MW546070.1,phiK - subgroup a,phiK,0
+MW546071.1,phiRemus,phiRemus,0
+MW546072.1,phiK - subgroup a,phiK,0
+MW546073.1,phiK - subgroup b,phiStab20,0
+MW546074.1,phiK - subgroup a,phiK,0
+MW546075.1,phiRemus,phiRemus,0
+MW546077.1,phiRemus,phiRemus,0
+MW554488.1,phi11,phi11,1
+MW627293.1,phi13,phi13,0
+MW650841.1,phi13,phi13,1
+MW864250.1,phiP68,phiP68,0
+MW864251.1,phiP68,phiP68,0
+MW864252.1,phiRemus,phiRemus,0
+MW924889.1,phi13,phi13,0
+MZ041098.1,phi11,phi11,0
+MZ417315.1,phiK - subgroup d,phiPG2021-10,0
+MZ417319.1,phiK - subgroup e,phiPG2021-17,0
+MZ417320.1,phiK - subgroup e,phiPG2021-17,0
+MZ417321.1,phiK - subgroup d,phiPG2021-10,0
+MZ417322.1,phiK - subgroup e,phiPG2021-17,0
+MZ417327.1,phiK - subgroup d,phiPG2021-10,0
+MZ417328.1,phiK - subgroup d,phiPG2021-10,0
+MZ417331.1,phiK - subgroup d,phiPG2021-10,0
+MZ417332.1,phiK - subgroup d,phiPG2021-10,0
+MZ417337.1,phiK - subgroup e,phiPG2021-17,1
+MZ417340.1,phiK - subgroup e,phiPG2021-17,0
+MZ417345.1,phiK - subgroup d,phiPG2021-10,1
+MZ417346.1,phiK - subgroup e,phiPG2021-17,0
+MZ417347.1,phiK - subgroup d,phiPG2021-10,0
+MZ417350.1,phiK - subgroup e,phiPG2021-17,1
+MZ417354.1,phiK - subgroup d,phiPG2021-10,1
+MZ427930.2,phiK - subgroup c,phiSA012,0
+MZ570582.1,phi13,phi13,0
+MZ573923.1,phiK - subgroup c,phiSA012,0
+MZ643272.1,phiRemus,phiRemus,0
+MZ956762.1,phiK - subgroup a,phiK,0
+NC_002661.2,phi12,phi12,0
+NC_003288.1,phi11,phi11,1
+NC_004615.1,phi11,phi11,0
+NC_004616.1,phi12,phi12,0
+NC_004617.1,phi13,phi13,0
+NC_004678.1,phiP68,phiP68,0
+NC_004679.1,phiP68,phiP68,0
+NC_004740.1,phi13,phi13,0
+NC_005356.1,phi13,phi13,0
+NC_005880.2,phiK - subgroup a,phiK,0
+NC_007046.1,phiP68,phiP68,1
+NC_007048.1,phi11,phi11,0
+NC_007049.1,phi11,phi11,0
+NC_007052.1,phi12,phi12,0
+NC_007053.1,phi12,phi12,0
+NC_007054.1,phi12,phi12,0
+NC_007057.1,phi11,phi11,0
+NC_007058.1,phi11,phi11,0
+NC_007059.1,phi11,phi11,1
+NC_007060.1,phi11,phi11,0
+NC_007061.1,phi11,phi11,1
+NC_007062.1,phi11,phi11,0
+NC_007063.1,phi11,phi11,0
+NC_007064.1,phi11,phi11,1
+NC_007065.1,phi11,phi11,0
+NC_007066.1,phiK - subgroup a,phiK,0
+NC_008583.1,phi11,phi11,0
+NC_008617.1,phi13,phi13,0
+NC_008689.1,phi13,phi13,0
+NC_008798.1,phi11,phi11,0
+NC_008799.1,phi11,phi11,1
+NC_009526.1,phi11,phi11,1
+NC_009875.1,phiP68,phiP68,1
+NC_010147.1,phi11,phi11,0
+NC_010808.1,phi11,phi11,0
+NC_011344.1,phi12,phi12,0
+NC_011612.1,phi12,phi12,0
+NC_011614.1,phi11,phi11,1
+NC_013195.1,phi13,phi13,0
+NC_014460.1,phi11,phi11,0
+NC_016565.1,phiCSA13,phiCSA13,1
+NC_017968.1,phi11,phi11,0
+NC_019448.1,phiK - subgroup a,phiK,0
+NC_019511.1,phiRemus,phiRemus,0
+NC_019513.1,phi12,phi12,0
+NC_019726.1,phiK - subgroup a,phiK,0
+NC_019921.1,phi13,phi13,0
+NC_020877.1,phiRemus,phiRemus,0
+NC_021323.1,phi12,phi12,0
+NC_021326.1,phi11,phi11,0
+NC_021332.1,phi11,phi11,1
+NC_021773.2,phi13,phi13,0
+NC_021863.1,phi11,phi11,1
+NC_022090.1,phiRemus,phiRemus,0
+NC_022758.1,phi12,phi12,0
+NC_022918.1,phiK - subgroup a,phiK,0
+NC_022920.1,phiK - subgroup a,phiK,0
+NC_023009.1,phiK - subgroup a,phiK,0
+NC_023499.1,phi13,phi13,0
+NC_023500.1,phi11,phi11,1
+NC_023573.1,phiK - subgroup c,phiSA012,0
+NC_024391.1,phi11,phi11,1
+NC_025416.1,phiK - subgroup b,phiStab20,0
+NC_025417.1,phiK - subgroup a,phiK,0
+NC_025426.1,phiK - subgroup c,phiSA012,0
+NC_025460.1,phi13,phi13,0
+NC_026016.1,phi13,phi13,1
+NC_028669.1,phi11,phi11,0
+NC_028765.1,phiK - subgroup b,phiStab20,0
+NC_028775.1,phi13,phi13,0
+NC_028821.1,phiP68,phiP68,1
+NC_028859.1,phi11,phi11,0
+NC_028862.1,phi12,phi12,0
+NC_028864.1,phi11,phi11,0
+NC_028913.1,phi11,phi11,0
+NC_028915.1,phi11,phi11,1
+NC_028917.1,phi11,phi11,1
+NC_029010.1,phi11,phi11,0
+NC_029080.1,phiK - subgroup a,phiK,0
+NC_030652.1,phi11,phi11,0
+NC_030933.1,phiRemus,phiRemus,0
+NC_031008.1,phiP68,phiP68,1
+NC_031046.1,phiCSA13,phiCSA13,1
+NC_047720.1,phiK - subgroup a,phiK,0
+NC_047721.1,phiK - subgroup a,phiK,0
+NC_047722.1,phiK - subgroup a,phiK,0
+NC_047723.1,phiK - subgroup a,phiK,0
+NC_047724.1,phiK - subgroup a,phiK,0
+NC_047725.1,phiK - subgroup a,phiK,0
+NC_047726.1,phiK - subgroup a,phiK,0
+NC_047727.1,phiK - subgroup a,phiK,0
+NC_047728.1,phiK - subgroup a,phiK,0
+NC_047729.1,phiK - subgroup a,phiK,0
+NC_047730.1,phiK - subgroup a,phiK,0
+NC_047731.1,phiK - subgroup a,phiK,0
+NC_047732.1,phiK - subgroup a,phiK,0
+NC_047788.1,phiP68,phiP68,1
+NC_047919.1,phiP68,phiP68,1
+NC_047945.1,phiBS1,phiBS1,0
+NC_047948.1,phiBS1,phiBS1,1
+NC_048107.1,phiP68,phiP68,1
+NC_048159.1,phiCSA13,phiCSA13,1
+NC_048624.1,phi13,phi13,1
+NC_048634.1,phi13,phi13,0
+NC_048635.1,phi13,phi13,1
+NC_048636.1,phi13,phi13,0
+NC_048644.1,phi13,phi13,0
+NC_048657.1,phi13,phi13,1
+NC_048681.1,phi13,phi13,1
+NC_048710.1,phi13,phi13,0
+NC_048711.1,phi13,phi13,1
+NC_048713.1,phi13,phi13,0
+NC_054973.1,phi11,phi11,0
+NC_054974.1,phi11,phi11,1
+NC_054975.1,phi11,phi11,1
+NC_054976.1,phi11,phi11,0
+NC_054977.1,phi11,phi11,1
+NC_054979.1,phi11,phi11,0
+NC_054980.1,phi11,phi11,0
+NC_054981.1,phi11,phi11,1
+NC_054982.1,phi11,phi11,1
+NC_054983.1,phi11,phi11,0
+NC_055038.1,phi12,phi12,0
+NC_055039.1,phi12,phi12,0
+NC_055040.1,phi12,phi12,1
+NC_055041.1,phi12,phi12,0
+NC_055042.1,phi12,phi12,1
+NC_055043.1,phi12,phi12,0
+NC_055044.1,phi12,phi12,0
+NC_055046.1,phi12,phi12,0
+NC_055047.1,phi12,phi12,0
+NC_055048.1,phi12,phi12,0
+NC_055049.1,phi12,phi12,0
+NC_055802.1,phiP68,phiP68,1
+NC_055814.1,phiP68,phiP68,1
+NC_055916.1,phiP68,phiP68,1
+NC_070878.1,phiP68,phiP68,1
+OL362280.1,phiK - subgroup a,phiK,0
+OL436245.1,phiBS1,phiBS1,1
+OL436246.1,phiRemus,phiRemus,0
+OL690335.1,phi12,phi12,0
+OL741057.1,phiK - subgroup e,phiPG2021-17,1
+OL840290.1,phi12,phi12,0
+OL960567.1,phiK - subgroup a,phiK,0
+OL960568.1,phiK - subgroup a,phiK,0
+OL960569.1,phiK - subgroup a,phiK,0
+OM030343.1,phiK - subgroup a,phiK,0
+OM304856.1,phi12,phi12,0
+OM373557.1,phiK - subgroup a,phiK,0
+OM439662.1,phi11,phi11,0
+OM439663.1,phi11,phi11,0
+OM439664.1,phi13,phi13,0
+OM439665.1,phi12,phi12,0
+OM439666.1,phi11,phi11,0
+OM439667.1,phi12,phi12,0
+OM439668.1,phi11,phi11,0
+OM439669.1,phi11,phi11,0
+OM439670.1,phi11,phi11,0
+OM439671.1,phi11,phi11,1
+OM439672.1,phi11,phi11,0
+OM439673.1,phi11,phi11,0
+OM439674.1,phi11,phi11,1
+OM439675.1,phi11,phi11,1
+OM687507.1,phi12,phi12,0
+OM687508.1,phi12,phi12,0
+OM687509.1,phi12,phi12,0
+OM687510.1,phi12,phi12,0
+OM850391.1,phiK - subgroup f,not tested,0
+OM850392.1,phiK - subgroup f,not tested,0
+ON113344.1,phiK - subgroup f,not tested,1
+ON220160.1,phi12,phi12,0
+ON229621.1,phi12,phi12,0
+ON513432.1,phi11,phi11,0
+ON571632.1,phi11,phi11,1
+ON814135.1,phiRemus,phiRemus,0
+ON856257.1,phi12,phi12,0
+ON856258.1,phi12,phi12,0
+ON866946.1,phiRemus,phiRemus,0
+ON911714.1,phi11,phi11,1
+ON911715.1,phi11,phi11,0
+ON911716.1,phi11,phi11,1
+ON911717.1,phi11,phi11,0
+ON911718.1,phi11,phi11,0
+OP038319.1,phi12,phi12,0
+OP038320.1,phi13,phi13,0
+OP039102.1,phiK - subgroup a,phiK,0
+OP136131.1,phi12,phi12,0
+OP136132.1,phi12,phi12,0
+OP136133.1,phi13,phi13,0
+OP136134.1,phi12,phi12,0
+OP136135.1,phi13,phi13,0
+OP235318.1,phiK - subgroup c,phiSA012,0
+OP263967.1,phiK - subgroup b,phiStab20,0
+OP263968.1,phiK - subgroup b,phiStab20,0
+OP263969.1,phiRemus,phiRemus,0
+OP297178.1,phiK - outlier,not tested,1
+OP323059.1,phiK - subgroup b,phiStab20,0
+OP328420.1,phi12,phi12,0
+OP328422.1,phi12,phi12,0
+OP328423.1,phi13,phi13,0
+OP352121.1,phiK - subgroup a,phiK,0
+OP352122.1,phiK - subgroup a,phiK,0
+OP352124.1,phiK - subgroup a,phiK,0
+OP352125.1,phiK - subgroup a,phiK,0
+OP374156.1,phi12,phi12,0
+OP432864.1,phiRemus,phiRemus,1
+OP493557.1,phi13,phi13,0
+OP493558.1,phi13,phi13,0
+OP584903.1,phi12,phi12,0
+OP584904.1,phi12,phi12,0
+OP594307.1,phi11,phi11,1
+OP651044.1,phiK - subgroup a,phiK,0
+OP661216.1,phi12,phi12,0
+OP661217.1,phi12,phi12,0
+OP797801.1,phi12,phi12,0
+OP856857.1,phiRemus,phiRemus,0
+OP902294.1,phiK - subgroup e,phiPG2021-17,1
+OP940114.1,phiRemus,phiRemus,1
+OP947204.1,phi11,phi11,1
+OP961718.1,phiK - subgroup c,phiSA012,0
+OQ025229.1,phiRemus,phiRemus,0
+OQ025230.1,phiRemus,phiRemus,0
+OQ031494.1,phiK - subgroup a,phiK,0
+OQ094961.1,phiRemus,phiRemus,0
+OQ129425.1,phiK - subgroup e,phiPG2021-17,1
+OQ129426.1,phiBS1,phiBS1,1
+OQ302592.1,phiP68,phiP68,0
+OQ302593.1,phiP68,phiP68,1
+OQ428188.1,phiK - subgroup a,phiK,1
+OQ434248.1,phiK - subgroup c,phiSA012,0
+OQ557157.1,phiRemus,phiRemus,0
+OQ578993.1,phi12,phi12,0
+OQ578994.1,phi12,phi12,0
+OQ578995.1,phi12,phi12,1
+OQ594774.1,phiK - subgroup a,phiK,0
+OQ658779.1,phiP68,phiP68,1
+OQ687052.1,phi13,phi13,0
+OQ828659.1,phi13,phi13,0
+OQ851348.1,phi11,phi11,1
+OQ863049.1,phi12,phi12,0
+OQ915374.1,phiK - subgroup b,phiStab20,0
+OQ981145.1,phiK - subgroup c,phiSA012,0
+OR062948.1,phiP68,phiP68,1
+OR062949.1,phiK - subgroup b,phiStab20,0
+OR062950.1,phiK - subgroup a,phiK,1
+OR157981.1,phi13,phi13,0
+OR206057.1,phi12,phi12,0
+OR234014.1,phiRemus,phiRemus,1
+OR259390.1,phiP68,phiP68,1
+OR327749.1,phiK - subgroup a,phiK,0
+OR453397.1,phi11,phi11,0
+OR453398.1,phi11,phi11,0
+OR453399.1,phi11,phi11,1
+OR474483.1,phi11,phi11,1
+OR479082.1,phi12,phi12,0
+OR495699.1,phiK - subgroup b,phiStab20,0
+OR495700.1,phiK - subgroup b,phiStab20,0
+OR495701.1,phiK - subgroup a,phiK,0
+OR513903.1,phiK - subgroup a,phiK,0
+OR513904.1,phiK - subgroup a,phiK,0
+OR513905.1,phiK - subgroup a,phiK,0
+OR513906.1,phiK - subgroup a,phiK,0
+OR573959.1,phiP68,phiP68,1
+OR602701.1,phiP68,phiP68,1
+OR602702.1,phiK - subgroup b,phiStab20,0
+OR602703.1,phiK - subgroup b,phiStab20,0
+OR611155.1,phiK - subgroup b,phiStab20,0
+OR640346.1,phiK - subgroup b,phiStab20,0
+OR640347.1,phiK - subgroup b,phiStab20,0
+OR640348.1,phiK - subgroup b,phiStab20,0
+OR640349.1,phiK - subgroup b,phiStab20,0
+OR640350.1,phiK - subgroup b,phiStab20,0
+OR683639.1,phiP68,phiP68,1
+OR866204.1,phiK - subgroup a,phiK,0
+OR885926.1,phiK - subgroup b,phiStab20,1
+OR944503.1,phiP68,phiP68,1
+PP034388.1,phiK - subgroup e,phiPG2021-17,1
+PP098621.1,phi11,phi11,0
+PP098622.1,phi11,phi11,0
+PP098623.1,phi11,phi11,0
+PP098624.1,phi11,phi11,0
+PP098625.1,phi11,phi11,1
+PP135470.1,phiP68,phiP68,1
+PP140390.1,phiK - subgroup c,phiSA012,0
+PP197657.1,phi11,phi11,0
+PP357935.1,phi12,phi12,0
+PP471608.1,phiRemus,phiRemus,0
+PP541615.1,phiP68,phiP68,1
+PP544178.1,phi11,phi11,1
+PP554657.1,phi11,phi11,1
+PP661519.1,phiK - subgroup a,phiK,0
+PP723060.1,phiP68,phiP68,1
+PP729051.1,phiP68,phiP68,0
+PP729052.1,phiP68,phiP68,1
+PP910832.1,phiP68,phiP68,1
+PP952055.1,phi11,phi11,0
+PP974560.1,phiP68,phiP68,1
+PQ040437.1,phiK - subgroup a,phiK,0
+PQ046923.1,phiK - subgroup c,phiSA012,0
+PQ046924.1,phiK - subgroup c,phiSA012,1
+PQ046925.1,phiK - subgroup c,phiSA012,0
+PQ110032.1,phiCSA13,phiCSA13,1
+PQ156939.1,phiK - subgroup c,phiSA012,0
+PQ220375.1,phiK - subgroup c,phiSA012,0
+PQ281812.1,phi13,phi13,1
+PQ306518.1,phiK - subgroup b,phiStab20,0
+PQ306519.1,phiK - subgroup c,phiSA012,0
+PQ306540.1,phiK - subgroup b,phiStab20,0
+PQ306541.1,phiK - subgroup c,phiSA012,0
+PQ311674.1,phiRemus,phiRemus,1
+PQ338059.1,phi11,phi11,1
+PQ433354.1,phiK - subgroup a,phiK,0
+PQ516279.1,phiK - subgroup a,phiK,1
+PQ516280.1,phi13,phi13,0
+PQ567070.1,phi12,phi12,0
+PQ626786.1,phiK - subgroup b,phiStab20,0
+PQ777470.1,phiK - subgroup b,phiStab20,0
+PQ801475.1,phiK - subgroup a,phiK,1
+PQ819472.1,phiK - subgroup a,phiK,0
+PQ819473.1,phiK - subgroup a,phiK,0
+PQ819474.1,phiK - subgroup a,phiK,0
+PQ826494.1,phi12,phi12,0
+PQ849840.1,phiK - subgroup e,phiPG2021-17,1
+PV007823.1,phiP68,phiP68,1
+PV017447.1,phiRemus,phiRemus,0
+PV017448.1,phiRemus,phiRemus,0
+PV069679.1,phi12,phi12,0
+PV069680.1,phi12,phi12,0
+PV069681.1,phi11,phi11,1
+PV069682.1,phi11,phi11,1
+PV126492.1,phiK - subgroup a,phiK,0
+PV172160.1,phiRemus,phiRemus,0
+PV173766.1,phiP68,phiP68,1
+PV200781.1,phi13,phi13,0
+PV200782.1,phiP68,phiP68,0
+PV200783.1,phi13,phi13,0
+PV250207.1,phiK - subgroup a,phiK,0
+PV290134.1,phiK - subgroup c,phiSA012,0
+PV295866.1,phiRemus,phiRemus,0
+PV295872.1,phiP68,phiP68,0
+PV357173.1,phiK - subgroup b,phiStab20,0
+PV357174.1,phiK - subgroup b,phiStab20,0
+PV360683.1,phiRemus,phiRemus,0
+PV426864.1,phiRemus,phiRemus,0
+PV433238.1,phiK - subgroup a,phiK,0
+PV433239.1,phiK - subgroup a,phiK,0
+PV591857.1,phiP68,phiP68,1
+PV641622.1,phiK - subgroup d,phiPG2021-10,1
+PV641623.1,phiRemus,phiRemus,0
+PV654515.1,phiK - subgroup a,phiK,0
+PV658498.1,phi13,phi13,0
+PV717787.1,phiK - subgroup a,phiK,0
+PV768545.1,phi12,phi12,0
+PV775412.1,phiK - subgroup a,phiK,0
+PV797449.1,phiP68,phiP68,0
+PV934182.1,phiK - subgroup b,phiStab20,1
+PV962139.1,phiK - subgroup c,phiSA012,0
+PV985310.1,phiK - subgroup c,phiSA012,0
+PX021573.1,phi11,phi11,0
+PX021574.1,phi11,phi11,0
+PX021575.1,phiK - subgroup c,phiSA012,0
+PX102495.1,phi11,phi11,0
+PX270300.1,phi11,phi11,1
+PX309425.1,phi11,phi11,1
+PX376716.1,phiP68,phiP68,1
+PX531183.1,phiK - subgroup a,phiK,0
+PX548131.1,phi12,phi12,0
+PX550013.1,phiK - subgroup a,phiK,0
+PX550014.1,phiK - subgroup a,phiK,0
+PX570625.1,phiBS1,phiBS1,1
+PX655697.1,phiK - subgroup a,phiK,1
+PX662073.1,phiP68,phiP68,0
+PX662074.1,phiP68,phiP68,1
+PX787798.1,phiP68,phiP68,1
+PX842636.1,phi11,phi11,1
+PX842708.1,phiRemus,phiRemus,1
+PX848770.1,phiK - subgroup b,phiStab20,0
+PX872122.1,phiRemus,phiRemus,0
+PX943855.1,phiRemus,phiRemus,0
+PX974351.1,phi12,phi12,0
+PZ019817.1,phiP68,phiP68,1
+PZ025973.1,phiP68,phiP68,1
+PZ051231.1,phiRemus,phiRemus,0
+PZ051232.1,phiRemus,phiRemus,0
+PZ125038.1,phiK - subgroup a,phiK,0
+PZ151111.1,phiK - subgroup a,phiK,0
+PZ151112.1,phiK - subgroup a,phiK,0
+PZ179498.1,phi12,phi12,0
+PZ179499.1,phi11,phi11,1
+PZ180072.1,phiRemus,phiRemus,0
+PZ180073.1,phiRemus,phiRemus,0
+PZ239606.1,phi13,phi13,0
+PZ239607.1,phi12,phi12,0
+PZ239608.1,phi12,phi12,0
+PZ239609.1,phi13,phi13,0
+PZ239610.1,phi13,phi13,0
+PZ239611.1,phi13,phi13,1
+PZ256255.1,phiK - subgroup a,phiK,0
+PZ256256.1,phiK - subgroup a,phiK,0
+PZ256257.1,phiK - subgroup a,phiK,0
+PZ279441.1,phiP68,phiP68,0
+PZ279442.1,phiRemus,phiRemus,1
+PZ347673.1,phiK - subgroup b,phiStab20,0
+PZ347674.1,phiK - subgroup b,phiStab20,0
+PZ347675.1,phiK - subgroup b,phiStab20,1
+PZ347676.1,phiK - subgroup b,phiStab20,0
+PZ347677.1,phiK - subgroup b,phiStab20,1
+PZ347678.1,phiK - subgroup b,phiStab20,0
+PZ347679.1,phiK - subgroup a,phiK,0
+PZ347680.1,phiK - subgroup b,phiStab20,0
+PZ347681.1,phiK - subgroup b,phiStab20,0
+PZ348391.1,phiK - subgroup d,phiPG2021-10,1
+PZ371295.1,phi13,phi13,0
+PZ379590.1,phi12,phi12,0
+PZ379591.1,phi12,phi12,0
+PZ379592.1,phi12,phi12,0
+PZ388267.1,phiK - subgroup b,phiStab20,0
+PZ388268.1,phiK - subgroup b,phiStab20,0
+PZ388269.1,phiK - subgroup b,phiStab20,1
+PZ402950.1,phiP68,phiP68,1
+PZ447477.1,phi13,phi13,1
+PZ456474.1,phiK - subgroup c,phiSA012,1
+PZ481210.1,phiK - subgroup a,phiK,0
+PZ481211.1,phiK - subgroup a,phiK,0
+PZ481212.1,phiK - subgroup a,phiK,0
+PZ481213.1,phiK - subgroup a,phiK,0
+PZ481214.1,phiRemus,phiRemus,0
+PZ481215.1,phiK - subgroup a,phiK,0
+PZ481216.1,phiK - subgroup a,phiK,0
+PZ481217.1,phiK - subgroup a,phiK,0
+PZ481218.1,phiRemus,phiRemus,0
+PZ481219.1,phiK - subgroup a,phiK,0
+PZ481220.1,phiK - subgroup a,phiK,0
+PZ481221.1,phiK - subgroup a,phiK,0
+PZ481222.1,phiK - subgroup a,phiK,0
+PZ481223.1,phiK - subgroup a,phiK,0
+PZ481224.1,phiK - subgroup a,phiK,0
+PZ481225.1,phiRemus,phiRemus,0
+PZ481226.1,phiK - subgroup a,phiK,0
+PZ481227.1,phiK - subgroup a,phiK,0
+PZ481228.1,phiK - subgroup a,phiK,0
+PZ481229.1,phiK - subgroup a,phiK,0
+PZ481230.1,phiRemus,phiRemus,0
+PZ481231.1,phiK - subgroup a,phiK,0
+PZ481232.1,phiK - subgroup a,phiK,0
+PZ481233.1,phiRemus,phiRemus,1
+PZ481234.1,phiK - subgroup a,phiK,0
+PZ483753.1,phi13,phi13,0
+PZ483754.1,phi13,phi13,0
+PZ483755.1,phi12,phi12,1
+PZ490547.1,phiK - subgroup e,phiPG2021-17,0
+PZ517020.1,phiK - subgroup e,phiPG2021-17,1
+PZ622580.1,phiK - subgroup a,phiK,0
+PZ622581.1,phiK - subgroup a,phiK,0
+PZ622582.1,phiK - subgroup a,phiK,0
+PZ622583.1,phiK - subgroup a,phiK,0
+PZ622584.1,phiK - subgroup a,phiK,0
+PZ622585.1,phiK - subgroup a,phiK,0
+PZ622586.1,phiK - subgroup a,phiK,0
+PZ622587.1,phiK - subgroup a,phiK,0
+PZ622596.1,phiK - subgroup a,phiK,1
