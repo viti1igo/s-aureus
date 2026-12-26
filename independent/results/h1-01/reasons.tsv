@@ -1,0 +1,25 @@
+view	reason	total	complete	partial	unknown	example_complete	example_partial	example_unknown
+primary	source_conflict	2	1	1	0	NC_009526.1	DQ517338.1	
+primary	genus_only	115	91	24	0	KJ206559.1	MN935200.1	
+primary	unclear_name	5	0	5	0		AF132670.1	
+primary	missing_species	219	146	72	1	AF513032.1	AY158000.1	PY840057.1
+primary	other	1045	94	951	0	GU169904.1	MG010123.1	
+total	all_ambiguous	1386	332	1053	1	AF513032.1	AF132670.1	PY840057.1
+within_other	host_disagreement	3	3	0	0	KY389063.1		
+within_other	other_host_or_spelling	33	31	2	0	KJ804259.1	PP961382.1	
+within_other	other_host_or_spelling,host_disagreement	2	2	0	0	KX232515.1		
+within_other	prophage_label	4	4	0	0	NC_002486.1		
+within_other	unverified_title	1000	52	948	0	GU169904.1	MG010123.1	
+within_other	update_before_creation	1	0	1	0		U72397.1	
+within_other	virus_report_missing	2	2	0	0	PV821423.1		
+original_flag	completeness_unknown	1	0	0	1			PY840057.1
+original_flag	host_disagreement	5	5	0	0	KX232515.1		
+original_flag	host_species_missing	341	238	102	1	AF513032.1	AF132670.1	PY840057.1
+original_flag	other_host_or_spelling	35	33	2	0	KJ804259.1	PP961382.1	
+original_flag	prophage_label	4	4	0	0	NC_002486.1		
+original_flag	unverified_title	1052	54	998	0	GU169904.1	KM389214.1	
+original_flag	update_before_creation	1	0	1	0		U72397.1	
+original_flag	virus_report_missing	3	2	0	1	PV821423.1		PY840057.1
+overlap	blank_raw_host	226	147	78	1	AF513032.1	AF132670.1	PY840057.1
+overlap	cross_source_species	0	0	0	0			
+overlap	cross_source_level	2	1	1	0	NC_009526.1	DQ517338.1	

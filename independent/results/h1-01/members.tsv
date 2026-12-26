@@ -1,0 +1,351 @@
+accession_version	source	completeness	group_id	primary_reason	cross_source_conflict	review_reasons	raw_host	host_species_as_written	ncbi_virus_host	organism	genus_signal	status	decision
+AF424781.1	GenBank	COMPLETE	G001				Staphylococcus aureus strain 8325	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage phi 11	organism,title,host,virus_host	clear	pending_H1
+NC_004615.1	RefSeq	COMPLETE	G001				Staphylococcus aureus strain 8325	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage phi 11	organism,title,host,virus_host	clear	pending_H1
+AF424782.1	GenBank	COMPLETE	G002				Staphylococcus aureus strain 8325	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage phi 12	organism,title,host,virus_host	clear	pending_H1
+NC_004616.1	RefSeq	COMPLETE	G002	other		prophage_label	Staphylococcus aureus subsp. aureus NCTC 8325	Staphylococcus aureus	Staphylococcus aureus subsp. aureus NCTC 8325	Staphylococcus phage phi 12	organism,title,host,virus_host	ambiguous	pending_H1
+AF424783.1	GenBank	COMPLETE	G003				Staphylococcus aureus strain 8325	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage phi 13	organism,title,host,virus_host	clear	pending_H1
+NC_004617.1	RefSeq	COMPLETE	G003	other		prophage_label	Staphylococcus aureus subsp. aureus NCTC 8325	Staphylococcus aureus	Staphylococcus aureus subsp. aureus NCTC 8325	Staphylococcus phage phi 13	organism,title,host,virus_host	ambiguous	pending_H1
+AF513032.1	GenBank	COMPLETE	G004	missing_species		host_species_missing			Staphylococcus	Staphylococcus phage phi44AHJD	organism,title,virus_host	ambiguous	pending_H1
+NC_004678.1	RefSeq	COMPLETE	G004	missing_species		host_species_missing			Staphylococcus	Staphylococcus phage phi44AHJD	organism,title,virus_host	ambiguous	pending_H1
+AF513033.1	GenBank	COMPLETE	G005	missing_species		host_species_missing			Staphylococcus	Staphylococcus phage P68	organism,title,virus_host	ambiguous	pending_H1
+NC_004679.1	RefSeq	COMPLETE	G005				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage P68	organism,title,host,virus_host	clear	pending_H1
+AY508486.1	GenBank	COMPLETE	G006	missing_species		host_species_missing			Staphylococcus	Staphylococcus phage 77	organism,title,virus_host	ambiguous	pending_H1
+NC_005356.1	RefSeq	COMPLETE	G006				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage 77	organism,title,host,virus_host	clear	pending_H1
+AY954949.1	GenBank	COMPLETE	G007	missing_species		host_species_missing			Staphylococcus	Staphylococcus phage 66	organism,virus_host	ambiguous	pending_H1
+NC_007046.1	RefSeq	COMPLETE	G007				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage 66	organism,title,host,virus_host	clear	pending_H1
+AY954950.1	GenBank	COMPLETE	G008	missing_species		host_species_missing			Staphylococcus	Staphylococcus phage 187	organism,title,virus_host	ambiguous	pending_H1
+NC_007047.1	RefSeq	COMPLETE	G008	missing_species		host_species_missing			Staphylococcus	Staphylococcus phage 187	organism,title,virus_host	ambiguous	pending_H1
+AY954951.1	GenBank	COMPLETE	G009	missing_species		host_species_missing			Staphylococcus	Staphylococcus phage 69	organism,title,virus_host	ambiguous	pending_H1
+NC_007048.1	RefSeq	COMPLETE	G009				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage 69	organism,title,host,virus_host	clear	pending_H1
+AY954952.1	GenBank	COMPLETE	G010	missing_species		host_species_missing			Staphylococcus	Staphylococcus phage 53	organism,title,virus_host	ambiguous	pending_H1
+NC_007049.1	RefSeq	COMPLETE	G010				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage 53	organism,title,host,virus_host	clear	pending_H1
+AY954953.1	GenBank	COMPLETE	G011	missing_species		host_species_missing			Staphylococcus	Staphylococcus phage 85	organism,title,virus_host	ambiguous	pending_H1
+NC_007050.1	RefSeq	COMPLETE	G011				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage 85	organism,title,host,virus_host	clear	pending_H1
+AY954954.1	GenBank	COMPLETE	G012	missing_species		host_species_missing			Staphylococcus	Staphylococcus phage 2638A	organism,virus_host	ambiguous	pending_H1
+NC_007051.1	RefSeq	COMPLETE	G012				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage 2638A	organism,title,host,virus_host	clear	pending_H1
+AY954955.1	GenBank	COMPLETE	G013	missing_species		host_species_missing			Staphylococcus	Staphylococcus phage 42E	organism,title,virus_host	ambiguous	pending_H1
+NC_007052.1	RefSeq	COMPLETE	G013				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage 42E	organism,title,host,virus_host	clear	pending_H1
+AY954956.1	GenBank	COMPLETE	G014	missing_species		host_species_missing			Staphylococcus	Staphylococcus phage 3A	organism,title,virus_host	ambiguous	pending_H1
+NC_007053.1	RefSeq	COMPLETE	G014				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage 3A	organism,title,host,virus_host	clear	pending_H1
+AY954957.1	GenBank	COMPLETE	G015	missing_species		host_species_missing			Staphylococcus	Staphylococcus phage 47	organism,title,virus_host	ambiguous	pending_H1
+NC_007054.1	RefSeq	COMPLETE	G015				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage 47	organism,title,host,virus_host	clear	pending_H1
+AY954958.1	GenBank	COMPLETE	G016	missing_species		host_species_missing			Staphylococcus	Staphylococcus phage 37	organism,title,virus_host	ambiguous	pending_H1
+NC_007055.1	RefSeq	COMPLETE	G016				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage 37	organism,title,host,virus_host	clear	pending_H1
+AY954959.1	GenBank	COMPLETE	G017	missing_species		host_species_missing			Staphylococcus	Staphylococcus phage EW	organism,title,virus_host	ambiguous	pending_H1
+NC_007056.1	RefSeq	COMPLETE	G017				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage EW	organism,title,host,virus_host	clear	pending_H1
+AY954960.1	GenBank	COMPLETE	G018	missing_species		host_species_missing			Staphylococcus	Staphylococcus phage 96	organism,title,virus_host	ambiguous	pending_H1
+NC_007057.1	RefSeq	COMPLETE	G018				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage 96	organism,title,host,virus_host	clear	pending_H1
+AY954961.1	GenBank	COMPLETE	G019	missing_species		host_species_missing			Staphylococcus	Staphylococcus phage ROSA	organism,virus_host	ambiguous	pending_H1
+NC_007058.1	RefSeq	COMPLETE	G019				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage ROSA	organism,title,host,virus_host	clear	pending_H1
+AY954962.1	GenBank	COMPLETE	G020	missing_species		host_species_missing			Staphylococcus	Staphylococcus phage 71	organism,title,virus_host	ambiguous	pending_H1
+NC_007059.1	RefSeq	COMPLETE	G020				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage 71	organism,title,host,virus_host	clear	pending_H1
+AY954963.1	GenBank	COMPLETE	G021	missing_species		host_species_missing			Staphylococcus	Staphylococcus phage 55	organism,title,virus_host	ambiguous	pending_H1
+NC_007060.1	RefSeq	COMPLETE	G021				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage 55	organism,title,host,virus_host	clear	pending_H1
+AY954964.1	GenBank	COMPLETE	G022	missing_species		host_species_missing			Staphylococcus	Staphylococcus phage 29	organism,title,virus_host	ambiguous	pending_H1
+NC_007061.1	RefSeq	COMPLETE	G022				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage 29	organism,title,host,virus_host	clear	pending_H1
+AY954965.1	GenBank	COMPLETE	G023	missing_species		host_species_missing			Staphylococcus	Staphylococcus phage 52A	organism,title,virus_host	ambiguous	pending_H1
+NC_007062.1	RefSeq	COMPLETE	G023				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage 52A	organism,title,host,virus_host	clear	pending_H1
+AY954966.1	GenBank	COMPLETE	G024	missing_species		host_species_missing			Staphylococcus	Staphylococcus phage 88	organism,title,virus_host	ambiguous	pending_H1
+NC_007063.1	RefSeq	COMPLETE	G024				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage 88	organism,title,host,virus_host	clear	pending_H1
+AY954967.1	GenBank	COMPLETE	G025	missing_species		host_species_missing			Staphylococcus	Staphylococcus phage 92	organism,title,virus_host	ambiguous	pending_H1
+NC_007064.1	RefSeq	COMPLETE	G025				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage 92	organism,title,host,virus_host	clear	pending_H1
+AY954968.1	GenBank	COMPLETE	G026	missing_species		host_species_missing			Staphylococcus	Staphylococcus phage X2	organism,title,virus_host	ambiguous	pending_H1
+NC_007065.1	RefSeq	COMPLETE	G026				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage X2	organism,title,host,virus_host	clear	pending_H1
+AY954969.1	GenBank	COMPLETE	G027	missing_species		host_species_missing			Staphylococcus	Staphylococcus phage G1	organism,title,virus_host	ambiguous	pending_H1
+NC_007066.1	RefSeq	COMPLETE	G027				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage G1	organism,title,host,virus_host	clear	pending_H1
+AY954970.1	GenBank	COMPLETE	G028	missing_species		host_species_missing			Staphylococcus	Staphylococcus phage Twort	organism,title,virus_host	ambiguous	pending_H1
+NC_007021.1	RefSeq	COMPLETE	G028				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage Twort	organism,title,host,virus_host	clear	pending_H1
+CP062434.1	GenBank	COMPLETE	G029				Staphylococcus aureus NAS_NP_157	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage ECel-2020h	organism,title,host,virus_host	clear	pending_H1
+CP062444.1	GenBank	COMPLETE	G029				Staphylococcus aureus NAS_AN_142	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage ECel-2020e	organism,title,host,virus_host	clear	pending_H1
+CP062435.1	GenBank	COMPLETE	G030				Staphylococcus aureus NAS_NP_157	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage ECel-2020p	organism,title,host,virus_host	clear	pending_H1
+CP062445.1	GenBank	COMPLETE	G030				Staphylococcus aureus NAS_AN_142	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage ECel-2020o	organism,title,host,virus_host	clear	pending_H1
+DQ517338.1	GenBank	PARTIAL	G031	source_conflict	level	host_species_missing			Staphylococcus aureus	Staphylococcus phage 80alpha	organism,title,lab_host,virus_host,virus_lab_host	ambiguous	pending_H1
+NC_009526.1	RefSeq	COMPLETE	G031	source_conflict	level	host_species_missing			Staphylococcus aureus	Staphylococcus phage 80alpha	organism,title,lab_host,virus_host,virus_lab_host	ambiguous	pending_H1
+DQ530359.1	GenBank	COMPLETE	G032	missing_species		host_species_missing			Staphylococcus	Staphylococcus phage phinm1	organism,title,virus_host	ambiguous	pending_H1
+NC_008583.1	RefSeq	COMPLETE	G032	missing_species		host_species_missing			Staphylococcus	Staphylococcus phage phinm1	organism,title,virus_host	ambiguous	pending_H1
+DQ530360.1	GenBank	COMPLETE	G033	missing_species		host_species_missing			Staphylococcus	Staphylococcus phage phinm2	organism,title,virus_host	ambiguous	pending_H1
+NC_028913.1	RefSeq	COMPLETE	G033	missing_species		host_species_missing			Staphylococcus	Staphylococcus phage phinm2	organism,title,virus_host	ambiguous	pending_H1
+DQ530361.1	GenBank	COMPLETE	G034	missing_species		host_species_missing			Staphylococcus	Staphylococcus phage phiNM3	organism,title,virus_host	ambiguous	pending_H1
+NC_008617.1	RefSeq	COMPLETE	G034	missing_species		host_species_missing			Staphylococcus	Staphylococcus phage phiNM3	organism,title,virus_host	ambiguous	pending_H1
+DQ530362.1	GenBank	COMPLETE	G035	missing_species		host_species_missing			Staphylococcus	Staphylococcus phage phinm4	organism,title,virus_host	ambiguous	pending_H1
+NC_028864.1	RefSeq	COMPLETE	G035	missing_species		host_species_missing			Staphylococcus	Staphylococcus phage phinm4	organism,title,virus_host	ambiguous	pending_H1
+DQ831957.1	GenBank	COMPLETE	G036	missing_species		host_species_missing			Staphylococcus	Staphylococcus phage CNPH82	organism,title,virus_host	ambiguous	pending_H1
+NC_008722.1	RefSeq	COMPLETE	G036				Staphylococcus epidermidis	Staphylococcus epidermidis	Staphylococcus epidermidis	Staphylococcus phage CNPH82	organism,title,host,virus_host	clear	pending_H1
+DQ834250.1	GenBank	COMPLETE	G037	missing_species		host_species_missing			Staphylococcus	Staphylococcus phage PH15	organism,title,virus_host	ambiguous	pending_H1
+NC_008723.1	RefSeq	COMPLETE	G037				Staphylococcus epidermidis	Staphylococcus epidermidis	Staphylococcus epidermidis	Staphylococcus phage PH15	organism,title,host,virus_host	clear	pending_H1
+DQ908929.1	GenBank	COMPLETE	G038	missing_species		host_species_missing			Staphylococcus	Staphylococcus phage 80	organism,title,virus_host	ambiguous	pending_H1
+NC_030652.1	RefSeq	COMPLETE	G038	missing_species		host_species_missing			Staphylococcus	Staphylococcus phage 80	organism,title,virus_host	ambiguous	pending_H1
+EF136582.1	GenBank	PARTIAL	G039	missing_species		host_species_missing			Staphylococcus aureus	Staphylococcus phage 812	organism,title,lab_host,virus_host,virus_lab_host	ambiguous	pending_H1
+EF136583.1	GenBank	PARTIAL	G039	missing_species		host_species_missing			Staphylococcus epidermidis	Staphylococcus phage U16	organism,title,lab_host,virus_host,virus_lab_host	ambiguous	pending_H1
+EF136585.1	GenBank	PARTIAL	G040	missing_species		host_species_missing			Staphylococcus aureus	Staphylococcus phage 812	organism,title,lab_host,virus_host,virus_lab_host	ambiguous	pending_H1
+EF136586.1	GenBank	PARTIAL	G040	missing_species		host_species_missing			Staphylococcus aureus	Staphylococcus phage 812	organism,title,lab_host,virus_host,virus_lab_host	ambiguous	pending_H1
+EF462197.1	GenBank	COMPLETE	G041	missing_species		host_species_missing			Staphylococcus	Staphylococcus phage tp310-1	organism,title,virus_host	ambiguous	pending_H1
+NC_009761.3	RefSeq	COMPLETE	G041	missing_species		host_species_missing			Staphylococcus	Staphylococcus phage tp310-1	organism,title,virus_host	ambiguous	pending_H1
+EF462198.1	GenBank	COMPLETE	G042	missing_species		host_species_missing			Staphylococcus	Staphylococcus phage tp310-2	organism,title,virus_host	ambiguous	pending_H1
+NC_009762.3	RefSeq	COMPLETE	G042	missing_species		host_species_missing			Staphylococcus	Staphylococcus phage tp310-2	organism,title,virus_host	ambiguous	pending_H1
+EF462199.1	GenBank	COMPLETE	G043	missing_species		host_species_missing			Staphylococcus	Staphylococcus phage tp310-3	organism,title,virus_host	ambiguous	pending_H1
+NC_009763.3	RefSeq	COMPLETE	G043	missing_species		host_species_missing			Staphylococcus	Staphylococcus phage tp310-3	organism,title,virus_host	ambiguous	pending_H1
+EU136189.1	GenBank	COMPLETE	G044				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage SAP-2	organism,title,host,virus_host	clear	pending_H1
+NC_009875.1	RefSeq	COMPLETE	G044				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage SAP-2	organism,title,host,virus_host	clear	pending_H1
+EU418428.2	GenBank	COMPLETE	G045				Staphylococcus aureus NCTC9789 (=PS80)	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage A5W	organism,title,host,virus_host	clear	pending_H1
+NC_047728.1	RefSeq	COMPLETE	G045				Staphylococcus aureus NCTC9789 (=PS80)	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage A5W	organism,title,host,virus_host	clear	pending_H1
+EU861004.1	GenBank	COMPLETE	G046				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage vB_SauS-phiIPLA88	organism,title,host,virus_host	clear	pending_H1
+NC_011614.1	RefSeq	COMPLETE	G046				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage vB_SauS-phiIPLA88	organism,title,host,virus_host	clear	pending_H1
+EU861005.1	GenBank	COMPLETE	G047				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage phiSauS-IPLA35	organism,title,host,virus_host	clear	pending_H1
+NC_011612.1	RefSeq	COMPLETE	G047				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage phiSauS-IPLA35	organism,title,host,virus_host	clear	pending_H1
+FJ713816.1	GenBank	COMPLETE	G048				Staphylococcus aureus CN125	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage phiPVL-CN125	organism,title,host,virus_host	clear	pending_H1
+NC_012784.1	RefSeq	COMPLETE	G048				Staphylococcus aureus CN125	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage phiPVL-CN125	organism,title,host,virus_host	clear	pending_H1
+GQ398772.1	GenBank	COMPLETE	G049				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage P954	organism,title,host,virus_host	clear	pending_H1
+NC_013195.1	RefSeq	COMPLETE	G049				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage P954	organism,title,host,virus_host	clear	pending_H1
+GU477322.1	GenBank	COMPLETE	G050				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage SAP-26	organism,title,host,virus_host	clear	pending_H1
+NC_014460.1	RefSeq	COMPLETE	G050				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage SAP-26	organism,title,host,virus_host	clear	pending_H1
+GU722131.1	GenBank	PARTIAL	G051				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage 006	organism,title,host,virus_host	clear	pending_H1
+GU722132.1	GenBank	PARTIAL	G051				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage 001	organism,title,host,virus_host	clear	pending_H1
+HQ127381.1	GenBank	PARTIAL	G052		level		Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage TEM126	organism,title,host,virus_host	clear	pending_H1
+NC_054978.1	RefSeq	COMPLETE	G052		level		Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage TEM126	organism,title,host,virus_host	clear	pending_H1
+HQ163896.1	GenBank	COMPLETE	G053				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus bacteriophage Sb-1	organism,title,host,virus_host	clear	pending_H1
+NC_023009.1	RefSeq	COMPLETE	G053				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus bacteriophage Sb-1	organism,title,host,virus_host	clear	pending_H1
+JN192400.1	GenBank	COMPLETE	G054				Staphylococcus epidermidis	Staphylococcus epidermidis	Staphylococcus epidermidis	Staphylococcus phage vB_SepiS-phiIPLA5	organism,title,host,virus_host	clear	pending_H1
+NC_018281.1	RefSeq	COMPLETE	G054				Staphylococcus epidermidis	Staphylococcus epidermidis	Staphylococcus epidermidis	Staphylococcus phage vB_SepiS-phiIPLA5	organism,title,host,virus_host	clear	pending_H1
+JN192401.1	GenBank	COMPLETE	G055				Staphylococcus epidermidis	Staphylococcus epidermidis	Staphylococcus epidermidis	Staphylococcus phage vB_SepiS-phiIPLA7	organism,title,host,virus_host	clear	pending_H1
+NC_018284.1	RefSeq	COMPLETE	G055				Staphylococcus epidermidis	Staphylococcus epidermidis	Staphylococcus epidermidis	Staphylococcus phage vB_SepiS-phiIPLA7	organism,title,host,virus_host	clear	pending_H1
+JN700519.1	GenBank	COMPLETE	G056				Staphylococcus hominis	Staphylococcus hominis	Staphylococcus hominis	Staphylococcus phage StB27	organism,title,host,virus_host	clear	pending_H1
+NC_019914.1	RefSeq	COMPLETE	G056				Staphylococcus hominis	Staphylococcus hominis	Staphylococcus hominis	Staphylococcus phage StB27	organism,title,host,virus_host	clear	pending_H1
+JN700520.2	GenBank	COMPLETE	G057				Staphylococcus hominis	Staphylococcus hominis	Staphylococcus hominis	Staphylococcus phage StB12	organism,title,host,virus_host	clear	pending_H1
+NC_020490.2	RefSeq	COMPLETE	G057				Staphylococcus hominis	Staphylococcus hominis	Staphylococcus hominis	Staphylococcus phage StB12	organism,title,host,virus_host	clear	pending_H1
+JN700521.1	GenBank	COMPLETE	G058				Staphylococcus capitis	Staphylococcus capitis	Staphylococcus capitis	Staphylococcus phage StB20	organism,title,host,virus_host	clear	pending_H1
+NC_019915.1	RefSeq	COMPLETE	G058				Staphylococcus capitis	Staphylococcus capitis	Staphylococcus capitis	Staphylococcus phage StB20	organism,title,host,virus_host	clear	pending_H1
+JQ686190.1	GenBank	COMPLETE	G059				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage G15	organism,title,host,virus_host	clear	pending_H1
+NC_019448.1	RefSeq	COMPLETE	G059				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage G15	organism,title,host,virus_host	clear	pending_H1
+JQ779023.1	GenBank	COMPLETE	G060				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage SMSAP5	organism,title,host,virus_host	clear	pending_H1
+NC_019513.1	RefSeq	COMPLETE	G060				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage SMSAP5	organism,title,host,virus_host	clear	pending_H1
+JQ779024.1	GenBank	COMPLETE	G061				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage TEM123	organism,title,host,virus_host	clear	pending_H1
+NC_017968.1	RefSeq	COMPLETE	G061				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage TEM123	organism,title,host,virus_host	clear	pending_H1
+JQ957932.1	GenBank	COMPLETE	G062				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage StauST398-2	organism,title,host,virus_host	clear	pending_H1
+NC_021323.1	RefSeq	COMPLETE	G062				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage StauST398-2	organism,title,host,virus_host	clear	pending_H1
+JQ973847.1	GenBank	COMPLETE	G063				Staphylococcus aureus 1	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage StauST398-3	organism,title,host,virus_host	clear	pending_H1
+NC_021332.1	RefSeq	COMPLETE	G063				Staphylococcus aureus 1	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage StauST398-3	organism,title,host,virus_host	clear	pending_H1
+JX013863.1	GenBank	COMPLETE	G064				Staphylococcus aureus 100	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage StauST398-1	organism,title,host,virus_host	clear	pending_H1
+NC_021326.1	RefSeq	COMPLETE	G064				Staphylococcus aureus 100	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage StauST398-1	organism,title,host,virus_host	clear	pending_H1
+JX080300.2	GenBank	COMPLETE	G065	missing_species		host_species_missing			Staphylococcus aureus	Staphylococcus phage Staph1N	organism,title,lab_host,virus_host,virus_lab_host	ambiguous	pending_H1
+NC_047722.1	RefSeq	COMPLETE	G065	missing_species		host_species_missing			Staphylococcus aureus	Staphylococcus phage Staph1N	organism,title,lab_host,virus_host,virus_lab_host	ambiguous	pending_H1
+JX080301.2	GenBank	COMPLETE	G066	missing_species		host_species_missing			Staphylococcus aureus	Staphylococcus phage A3R	organism,title,lab_host,virus_host,virus_lab_host	ambiguous	pending_H1
+NC_047723.1	RefSeq	COMPLETE	G066	missing_species		host_species_missing			Staphylococcus aureus	Staphylococcus phage A3R	organism,title,lab_host,virus_host,virus_lab_host	ambiguous	pending_H1
+JX080302.2	GenBank	COMPLETE	G067	missing_species		host_species_missing			Staphylococcus aureus	Staphylococcus phage 676Z	organism,title,lab_host,virus_host,virus_lab_host	ambiguous	pending_H1
+NC_047724.1	RefSeq	COMPLETE	G067	missing_species		host_species_missing			Staphylococcus aureus	Staphylococcus phage 676Z	organism,title,lab_host,virus_host,virus_lab_host	ambiguous	pending_H1
+JX080303.2	GenBank	COMPLETE	G068	missing_species		host_species_missing			Staphylococcus aureus	Staphylococcus phage Fi200W	organism,title,lab_host,virus_host,virus_lab_host	ambiguous	pending_H1
+NC_047725.1	RefSeq	COMPLETE	G068	missing_species		host_species_missing			Staphylococcus aureus	Staphylococcus phage Fi200W	organism,title,lab_host,virus_host,virus_lab_host	ambiguous	pending_H1
+JX080304.2	GenBank	COMPLETE	G069	missing_species		host_species_missing			Staphylococcus aureus	Staphylococcus phage MSA6	organism,title,lab_host,virus_host,virus_lab_host	ambiguous	pending_H1
+NC_047726.1	RefSeq	COMPLETE	G069	missing_species		host_species_missing			Staphylococcus aureus	Staphylococcus phage MSA6	organism,title,lab_host,virus_host,virus_lab_host	ambiguous	pending_H1
+JX080305.2	GenBank	COMPLETE	G070	missing_species		host_species_missing			Staphylococcus aureus	Staphylococcus phage P4W	organism,title,lab_host,virus_host,virus_lab_host	ambiguous	pending_H1
+NC_047727.1	RefSeq	COMPLETE	G070	missing_species		host_species_missing			Staphylococcus aureus	Staphylococcus phage P4W	organism,title,lab_host,virus_host,virus_lab_host	ambiguous	pending_H1
+JX094501.1	GenBank	COMPLETE	G071				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage SA13	organism,title,host,virus_host	clear	pending_H1
+NC_021863.1	RefSeq	COMPLETE	G071				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage SA13	organism,title,host,virus_host	clear	pending_H1
+JX174275.1	GenBank	COMPLETE	G072				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage LH1	organism,title,host,virus_host	clear	pending_H1
+NC_055041.1	RefSeq	COMPLETE	G072				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage LH1	organism,title,host,virus_host	clear	pending_H1
+JX194239.1	GenBank	COMPLETE	G073				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage SA11	organism,title,host,virus_host	clear	pending_H1
+NC_019511.1	RefSeq	COMPLETE	G073				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage SA11	organism,title,host,virus_host	clear	pending_H1
+JX274646.1	GenBank	COMPLETE	G074				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage SP5	organism,title,host,virus_host	clear	pending_H1
+NC_054977.1	RefSeq	COMPLETE	G074				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage SP5	organism,title,host,virus_host	clear	pending_H1
+JX846612.1	GenBank	COMPLETE	G075	missing_species		host_species_missing			Staphylococcus aureus	Staphylococcus phage vB_SauM_Remus	organism,title,lab_host,virus_host,virus_lab_host	ambiguous	pending_H1
+NC_022090.1	RefSeq	COMPLETE	G075	missing_species		host_species_missing			Staphylococcus aureus	Staphylococcus phage vB_SauM_Remus	organism,title,lab_host,virus_host,virus_lab_host	ambiguous	pending_H1
+JX846613.1	GenBank	COMPLETE	G076	missing_species		host_species_missing			Staphylococcus aureus	Staphylococcus phage vB_SauM_Romulus	organism,title,lab_host,virus_host,virus_lab_host	ambiguous	pending_H1
+NC_020877.1	RefSeq	COMPLETE	G076	missing_species		host_species_missing			Staphylococcus aureus	Staphylococcus phage vB_SauM_Romulus	organism,title,lab_host,virus_host,virus_lab_host	ambiguous	pending_H1
+JX875065.1	GenBank	COMPLETE	G077				Staphylococcus aureus PS80	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage SA5	organism,title,host,virus_host	clear	pending_H1
+NC_047721.1	RefSeq	COMPLETE	G077				Staphylococcus aureus PS80	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage SA5	organism,title,host,virus_host	clear	pending_H1
+JX878671.1	GenBank	COMPLETE	G078				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage JD007	organism,title,host,virus_host	clear	pending_H1
+NC_019726.1	RefSeq	COMPLETE	G078				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage JD007	organism,title,host,virus_host	clear	pending_H1
+KC012913.1	GenBank	COMPLETE	G079				Staphylococcus xylosus SMQ121	Staphylococcus xylosus	Staphylococcus xylosus	Staphylococcus phage Team1	organism,title,host,virus_host	clear	pending_H1
+NC_025417.1	RefSeq	COMPLETE	G079				Staphylococcus xylosus SMQ121	Staphylococcus xylosus	Staphylococcus xylosus	Staphylococcus phage Team1	organism,title,host,virus_host	clear	pending_H1
+KC342645.2	GenBank	COMPLETE	G080				Staphylococcus aureus JS201101	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage JS01	organism,title,host,virus_host	clear	pending_H1
+NC_021773.2	RefSeq	COMPLETE	G080				Staphylococcus aureus JS201101	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage JS01	organism,title,host,virus_host	clear	pending_H1
+KC595278.1	GenBank	COMPLETE	G081				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage StauST398-4	organism,title,host,virus_host	clear	pending_H1
+NC_023499.1	RefSeq	COMPLETE	G081				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage StauST398-4	organism,title,host,virus_host	clear	pending_H1
+KC595279.1	GenBank	COMPLETE	G082				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage StauST398-5	organism,title,host,virus_host	clear	pending_H1
+NC_023500.1	RefSeq	COMPLETE	G082				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage StauST398-5	organism,title,host,virus_host	clear	pending_H1
+KC677663.1	GenBank	COMPLETE	G083				Staphylococcus aureus ATCC 29213	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage SA12	organism,title,host,virus_host	clear	pending_H1
+NC_021801.1	RefSeq	COMPLETE	G083				Staphylococcus aureus ATCC 29213	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage SA12	organism,title,host,virus_host	clear	pending_H1
+KF021268.1	GenBank	COMPLETE	G084	missing_species		host_species_missing			Staphylococcus epidermidis	Staphylococcus phage phiIBB-SEP1	organism,title,lab_host,virus_host,virus_lab_host	ambiguous	pending_H1
+NC_041928.1	RefSeq	COMPLETE	G084	missing_species		host_species_missing			Staphylococcus epidermidis	Staphylococcus phage phiIBB-SEP1	organism,title,lab_host,virus_host,virus_lab_host	ambiguous	pending_H1
+KF589919.1	GenBank	COMPLETE	G085				Staphylococcus saprophyticus	Staphylococcus saprophyticus	Staphylococcus saprophyticus	Staphylococcus phage phiRS7	organism,title,host,virus_host	clear	pending_H1
+NC_022914.1	RefSeq	COMPLETE	G085				Staphylococcus saprophyticus	Staphylococcus saprophyticus	Staphylococcus saprophyticus	Staphylococcus phage phiRS7	organism,title,host,virus_host	clear	pending_H1
+KF598856.1	GenBank	COMPLETE	G086				methicillin-resistant Staphylococcus aureus YMC/09/04/R1988	Staphylococcus aureus	Staphylococcus	Staphylococcus phage YMC/09/04/R1988	organism,title,host,virus_host	clear	pending_H1
+NC_022758.1	RefSeq	COMPLETE	G086				methicillin-resistant Staphylococcus aureus YMC/09/04/R1988	Staphylococcus aureus	Staphylococcus	Staphylococcus phage YMC/09/04/R1988	organism,title,host,virus_host	clear	pending_H1
+KF766114.1	GenBank	COMPLETE	G087				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage K	organism,title,host,virus_host	clear	pending_H1
+NC_005880.2	RefSeq	COMPLETE	G087				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage K	organism,title,host,virus_host	clear	pending_H1
+KF831354.1	GenBank	COMPLETE	G088				Staphylococcus aureus HIP07256	Staphylococcus aureus	Staphylococcus aureus HIP07256	Staphylococcus phage phiBU01	organism,title,host,virus_host	clear	pending_H1
+NC_026016.1	RefSeq	COMPLETE	G088				Staphylococcus aureus HIP07256	Staphylococcus aureus	Staphylococcus aureus HIP07256	Staphylococcus phage phiBU01	organism,title,host,virus_host	clear	pending_H1
+KF929199.1	GenBank	COMPLETE	G089	missing_species		host_species_missing			Staphylococcus epidermidis	Staphylococcus phage vB_SepS_SEP9	organism,title,lab_host,virus_host,virus_lab_host	ambiguous	pending_H1
+NC_023582.1	RefSeq	COMPLETE	G089	missing_species		host_species_missing			Staphylococcus epidermidis	Staphylococcus phage vB_SepS_SEP9	organism,title,lab_host,virus_host,virus_lab_host	ambiguous	pending_H1
+KJ140076.1	GenBank	COMPLETE	G090				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage DW2	organism,title,host,virus_host	clear	pending_H1
+NC_024391.1	RefSeq	COMPLETE	G090				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage DW2	organism,title,host,virus_host	clear	pending_H1
+KJ206559.1	GenBank	COMPLETE	G091	genus_only		host_species_missing	Staphylococcus		Staphylococcus	Staphylococcus phage 812	organism,title,host,lab_host,virus_host,virus_lab_host	ambiguous	pending_H1
+NC_029080.1	RefSeq	COMPLETE	G091	genus_only		host_species_missing	Staphylococcus		Staphylococcus	Staphylococcus phage 812	organism,title,host,lab_host,virus_host,virus_lab_host	ambiguous	pending_H1
+KJ210330.1	GenBank	COMPLETE	G092	missing_species		host_species_missing			Staphylococcus aureus	Staphylococcus phage GRCS	organism,title,lab_host,virus_host,virus_lab_host	ambiguous	pending_H1
+NC_023550.1	RefSeq	COMPLETE	G092	missing_species		host_species_missing			Staphylococcus aureus	Staphylococcus phage GRCS	organism,title,lab_host,virus_host,virus_lab_host	ambiguous	pending_H1
+PZ025973.1	GenBank	COMPLETE	G092				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage SA-Mt1	organism,title,host,virus_host	clear	pending_H1
+KJ452291.1	GenBank	COMPLETE	G093				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage 3MRA	organism,title,host,virus_host	clear	pending_H1
+NC_028917.1	RefSeq	COMPLETE	G093				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage 3MRA	organism,title,host,virus_host	clear	pending_H1
+KJ452292.1	GenBank	COMPLETE	G094				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage 23MRA	organism,title,host,virus_host	clear	pending_H1
+NC_028775.1	RefSeq	COMPLETE	G094				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage 23MRA	organism,title,host,virus_host	clear	pending_H1
+KJ596420.1	GenBank	COMPLETE	G095				Staphylococcus aureus Sau119	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage phiSa119	organism,title,host,virus_host	clear	pending_H1
+NC_025460.1	RefSeq	COMPLETE	G095				Staphylococcus aureus Sau119	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage phiSa119	organism,title,host,virus_host	clear	pending_H1
+KJ716334.1	GenBank	COMPLETE	G096				Staphylococcus aureus RN4220	Staphylococcus aureus	Staphylococcus aureus subsp. aureus RN4220	Staphylococcus phage SA97	organism,title,host,virus_host	clear	pending_H1
+NC_029010.1	RefSeq	COMPLETE	G096				Staphylococcus aureus RN4220	Staphylococcus aureus	Staphylococcus aureus subsp. aureus RN4220	Staphylococcus phage SA97	organism,title,host,virus_host	clear	pending_H1
+KJ804259.1	GenBank	COMPLETE	G097	other		other_host_or_spelling	Homo sapiens	Homo sapiens	Homo sapiens	Staphylococcus phage 6ec	organism,title,lab_host,virus_lab_host	ambiguous	pending_H1
+NC_024355.1	RefSeq	COMPLETE	G097	other		other_host_or_spelling	Homo sapiens	Homo sapiens	Homo sapiens	Staphylococcus phage 6ec	organism,title,lab_host,virus_lab_host	ambiguous	pending_H1
+KJ888149.1	GenBank	COMPLETE	G098				Staphylococcus aureus BCP88	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage MCE-2014	organism,title,host,virus_host	clear	pending_H1
+NC_025416.1	RefSeq	COMPLETE	G098				Staphylococcus aureus BCP88	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage MCE-2014	organism,title,host,virus_host	clear	pending_H1
+KM216423.1	GenBank	COMPLETE	G099				Staphylococcus aureus XN108	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage P108	organism,title,host,virus_host	clear	pending_H1
+NC_025426.1	RefSeq	COMPLETE	G099				Staphylococcus aureus XN108	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage P108	organism,title,host,virus_host	clear	pending_H1
+KM366100.1	GenBank	COMPLETE	G100	missing_species		host_species_missing			Staphylococcus aureus	Staphylococcus phage BP39	organism,title,lab_host,virus_host,virus_lab_host	ambiguous	pending_H1
+NC_031046.1	RefSeq	COMPLETE	G100	missing_species		host_species_missing			Staphylococcus aureus	Staphylococcus phage BP39	organism,title,lab_host,virus_host,virus_lab_host	ambiguous	pending_H1
+KP027446.1	GenBank	COMPLETE	G101	genus_only		host_species_missing	Staphylococcus sp.		Staphylococcus sp.	Staphylococcus phage phiIPLA-RODI	organism,title,host,virus_host	ambiguous	pending_H1
+NC_028765.1	RefSeq	COMPLETE	G101	genus_only		host_species_missing	Staphylococcus sp.		Staphylococcus sp.	Staphylococcus phage phiIPLA-RODI	organism,title,host,virus_host	ambiguous	pending_H1
+KP027447.1	GenBank	COMPLETE	G102	genus_only		host_species_missing	Staphylococcus sp.		Staphylococcus sp.	Staphylococcus phage vB_SepM_ phiIPLA-C1C	organism,title,host,virus_host	ambiguous	pending_H1
+NC_028962.1	RefSeq	COMPLETE	G102	genus_only		host_species_missing	Staphylococcus sp.		Staphylococcus sp.	Staphylococcus phage vB_SepM_ phiIPLA-C1C	organism,title,host,virus_host	ambiguous	pending_H1
+KP687431.1	GenBank	COMPLETE	G103				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage IME-SA1	organism,title,host,virus_host	clear	pending_H1
+NC_047729.1	RefSeq	COMPLETE	G103				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage IME-SA1	organism,title,host,virus_host	clear	pending_H1
+KP687432.1	GenBank	COMPLETE	G104				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage IME-SA2	organism,title,host,virus_host	clear	pending_H1
+NC_047730.1	RefSeq	COMPLETE	G104				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage IME-SA2	organism,title,host,virus_host	clear	pending_H1
+KP735928.1	GenBank	COMPLETE	G105				Staphylococcus haemolyticus	Staphylococcus haemolyticus	Staphylococcus haemolyticus	Staphylococcus phage IME-SA4	organism,title,host,virus_host	clear	pending_H1
+NC_029025.1	RefSeq	COMPLETE	G105				Staphylococcus haemolyticus	Staphylococcus haemolyticus	Staphylococcus haemolyticus	Staphylococcus phage IME-SA4	organism,title,host,virus_host	clear	pending_H1
+KP881332.1	GenBank	COMPLETE	G106				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage Stau2	organism,title,host,virus_host	clear	pending_H1
+NC_030933.1	RefSeq	COMPLETE	G106				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage Stau2	organism,title,host,virus_host	clear	pending_H1
+KP893289.1	GenBank	COMPLETE	G107				Staphylococcus aureus NRL 09/166	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage B166	organism,title,host,lab_host,virus_host,virus_lab_host	clear	pending_H1
+NC_028859.1	RefSeq	COMPLETE	G107				Staphylococcus aureus NRL 09/166	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage B166	organism,title,host,lab_host,virus_host,virus_lab_host	clear	pending_H1
+KP893290.1	GenBank	COMPLETE	G108				Staphylococcus aureus NRL 08/236	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage B236	organism,title,host,lab_host,virus_host,virus_lab_host	clear	pending_H1
+NC_028915.1	RefSeq	COMPLETE	G108				Staphylococcus aureus NRL 08/236	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage B236	organism,title,host,lab_host,virus_host,virus_lab_host	clear	pending_H1
+KR902361.1	GenBank	COMPLETE	G109				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage IME-SA118	organism,title,host,virus_host	clear	pending_H1
+NC_047731.1	RefSeq	COMPLETE	G109				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage IME-SA118	organism,title,host,virus_host	clear	pending_H1
+KR908644.1	GenBank	COMPLETE	G110				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage IME-SA119	organism,title,host,virus_host	clear	pending_H1
+NC_047732.1	RefSeq	COMPLETE	G110				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage IME-SA119	organism,title,host,virus_host	clear	pending_H1
+KT186243.1	GenBank	COMPLETE	G111				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage vB_SauS_phi2	organism,title,host,virus_host	clear	pending_H1
+NC_028862.1	RefSeq	COMPLETE	G111				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage vB_SauS_phi2	organism,title,host,virus_host	clear	pending_H1
+KT344895.1	GenBank	COMPLETE	G112				Staphylococcus aureus Jevons B	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage phiJB	organism,title,host,lab_host,virus_host,virus_lab_host	clear	pending_H1
+NC_028669.1	RefSeq	COMPLETE	G112				Staphylococcus aureus Jevons B	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage phiJB	organism,title,host,lab_host,virus_host,virus_lab_host	clear	pending_H1
+KT429160.1	GenBank	COMPLETE	G113				Staphylococcus epidermidis 36-1	Staphylococcus epidermidis	Staphylococcus epidermidis 36-1	Staphylococcus phage SPbeta-like	organism,title,host,virus_host	clear	pending_H1
+NC_029119.1	RefSeq	COMPLETE	G113				Staphylococcus epidermidis 36-1	Staphylococcus epidermidis	Staphylococcus epidermidis 36-1	Staphylococcus phage SPbeta-like	organism,title,host,virus_host	clear	pending_H1
+KT429161.1	GenBank	COMPLETE	G114				Staphylococcus epidermidis 36-1	Staphylococcus epidermidis	Staphylococcus epidermidis 36-1	Staphylococcus phage StB20-like	organism,title,host,virus_host	clear	pending_H1
+NC_028821.1	RefSeq	COMPLETE	G114				Staphylococcus epidermidis 36-1	Staphylococcus epidermidis	Staphylococcus epidermidis 36-1	Staphylococcus phage StB20-like	organism,title,host,virus_host	clear	pending_H1
+KT809368.1	GenBank	COMPLETE	G115				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage P282	organism,title,host,virus_host	clear	pending_H1
+NC_048634.1	RefSeq	COMPLETE	G115				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage P282	organism,title,host,virus_host	clear	pending_H1
+KT809369.1	GenBank	COMPLETE	G116				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage P630	organism,title,host,virus_host	clear	pending_H1
+NC_048635.1	RefSeq	COMPLETE	G116				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage P630	organism,title,host,virus_host	clear	pending_H1
+KT878766.1	GenBank	COMPLETE	G117				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage P1105	organism,title,host,virus_host	clear	pending_H1
+NC_048636.1	RefSeq	COMPLETE	G117				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage P1105	organism,title,host,virus_host	clear	pending_H1
+KU598975.1	GenBank	COMPLETE	G118				Staphylococcus epidermidis LM1680	Staphylococcus epidermidis	Staphylococcus epidermidis	Staphylococcus phage CNPx	organism,title,host,virus_host	clear	pending_H1
+NC_031241.1	RefSeq	COMPLETE	G118				Staphylococcus epidermidis LM1680	Staphylococcus epidermidis	Staphylococcus epidermidis	Staphylococcus phage CNPx	organism,title,host,virus_host	clear	pending_H1
+KU992911.1	GenBank	COMPLETE	G119				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage SLPW	organism,title,host,virus_host	clear	pending_H1
+NC_031008.1	RefSeq	COMPLETE	G119				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage SLPW	organism,title,host,virus_host	clear	pending_H1
+KX171212.1	GenBank	COMPLETE	G120	genus_only		host_species_missing	Staphylococcus sp.		Staphylococcus sp.	Staphylococcus phage vB_SscM-1	organism,title,host,virus_host	ambiguous	pending_H1
+NC_047767.1	RefSeq	COMPLETE	G120	genus_only		host_species_missing	Staphylococcus sp.		Staphylococcus sp.	Staphylococcus phage vB_SscM-1	organism,title,host,virus_host	ambiguous	pending_H1
+KX232515.1	GenBank	COMPLETE	G121	other		other_host_or_spelling,host_disagreement	Homo sapiens	Homo sapiens	Staphylococcus aureus	Staphylococcus phage 3 AJ-2017	organism,title,virus_host	ambiguous	pending_H1
+NC_048644.1	RefSeq	COMPLETE	G121	other		other_host_or_spelling,host_disagreement	Homo sapiens	Homo sapiens	Staphylococcus aureus	Staphylococcus phage 3 AJ-2017	organism,title,virus_host	ambiguous	pending_H1
+KX827369.1	GenBank	COMPLETE	G122	missing_species		host_species_missing			Staphylococcus pseudintermedius	Staphylococcus phage SpT152	organism,title,lab_host,virus_host,virus_lab_host	ambiguous	pending_H1
+NC_055024.1	RefSeq	COMPLETE	G122	missing_species		host_species_missing			Staphylococcus pseudintermedius	Staphylococcus phage SpT152	organism,title,lab_host,virus_host,virus_lab_host	ambiguous	pending_H1
+KY000084.1	GenBank	COMPLETE	G123				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage SCH1	organism,title,host,virus_host	clear	pending_H1
+NC_047788.1	RefSeq	COMPLETE	G123				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage SCH1	organism,title,host,virus_host	clear	pending_H1
+KY056620.1	GenBank	COMPLETE	G124				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage P240	organism,title,host,virus_host	clear	pending_H1
+NC_055042.1	RefSeq	COMPLETE	G124				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage P240	organism,title,host,virus_host	clear	pending_H1
+KY442063.1	GenBank	COMPLETE	G125				Staphylococcus epidermidis RP62A	Staphylococcus epidermidis	Staphylococcus epidermidis RP62A	Staphylococcus phage Andhra	organism,title,host,virus_host	clear	pending_H1
+NC_047813.1	RefSeq	COMPLETE	G125				Staphylococcus epidermidis RP62A	Staphylococcus epidermidis	Staphylococcus epidermidis RP62A	Staphylococcus phage Andhra	organism,title,host,virus_host	clear	pending_H1
+KY471386.1	GenBank	COMPLETE	G126				Staphylococcus epidermidis CEMTC 2044	Staphylococcus epidermidis	Staphylococcus epidermidis	Staphylococcus phage St 134	organism,title,host,virus_host	clear	pending_H1
+NC_047814.1	RefSeq	COMPLETE	G126				Staphylococcus epidermidis CEMTC 2044	Staphylococcus epidermidis	Staphylococcus epidermidis	Staphylococcus phage St 134	organism,title,host,virus_host	clear	pending_H1
+KY653120.1	GenBank	COMPLETE	G127				Staphylococcus epidermidis IME1348	Staphylococcus epidermidis	Staphylococcus epidermidis	Staphylococcus phage IME1348_01	organism,title,host,virus_host	clear	pending_H1
+NC_055036.1	RefSeq	COMPLETE	G127				Staphylococcus epidermidis IME1348	Staphylococcus epidermidis	Staphylococcus epidermidis	Staphylococcus phage IME1348_01	organism,title,host,virus_host	clear	pending_H1
+KY653123.1	GenBank	COMPLETE	G128				Staphylococcus aureus IME1361	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage IME1361_01	organism,title,host,virus_host	clear	pending_H1
+NC_048657.1	RefSeq	COMPLETE	G128				Staphylococcus aureus IME1361	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage IME1361_01	organism,title,host,virus_host	clear	pending_H1
+KY653126.1	GenBank	COMPLETE	G129	genus_only		host_species_missing	Staphylococcus sp. IME1354		Staphylococcus	Staphylococcus virus IME1354_01	organism,title,host,virus_host	ambiguous	pending_H1
+NC_070727.1	RefSeq	COMPLETE	G129	genus_only		host_species_missing	Staphylococcus sp. IME1354		Staphylococcus	Staphylococcus virus IME1354_01	organism,title,host,virus_host	ambiguous	pending_H1
+KY695153.1	GenBank	COMPLETE	G130				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage SA7	organism,title,host,virus_host	clear	pending_H1
+NC_048658.1	RefSeq	COMPLETE	G130				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage SA7	organism,title,host,virus_host	clear	pending_H1
+PV658498.1	GenBank	COMPLETE	G130	genus_only		host_species_missing	Staphylococcus sp.		Staphylococcus sp.	Staphylococcus phage KO45	organism,title,host,virus_host	ambiguous	pending_H1
+MF428481.1	GenBank	COMPLETE	G131	missing_species		host_species_missing			Staphylococcus pseudintermedius E140	Staphylococcus phage SN8	organism,title,lab_host,virus_host,virus_lab_host	ambiguous	pending_H1
+NC_055020.1	RefSeq	COMPLETE	G131	missing_species		host_species_missing			Staphylococcus pseudintermedius E140	Staphylococcus phage SN8	organism,title,lab_host,virus_host,virus_lab_host	ambiguous	pending_H1
+MF580410.1	GenBank	COMPLETE	G132				Staphylococcus aureus subsp. aureus strain 15798 genotype ST1-MRSA-IVa	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage phiSa2wa_st1	organism,title,host,virus_host	clear	pending_H1
+NC_055045.1	RefSeq	COMPLETE	G132				Staphylococcus aureus subsp. aureus strain WBG8287 genotype ST1-MRSA-IVa (2B)	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage phiSa2wa_st1	organism,title,host,virus_host	clear	pending_H1
+MG029509.1	GenBank	COMPLETE	G133				Staphylococcus aureus subsp. aureus 18790 genotype ST5-MRSA-IVa (2B)	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage phiSa2wa_st5	organism,title,host,virus_host	clear	pending_H1
+NC_055046.1	RefSeq	COMPLETE	G133				Staphylococcus aureus subsp. aureus 18790 genotype ST5-MRSA-IVa (2B)	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage phiSa2wa_st5	organism,title,host,virus_host	clear	pending_H1
+MG029510.1	GenBank	COMPLETE	G134				Staphylococcus aureus subsp. aureus 16386 genotype ST22-MRSA-IVc (2B)	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage phiSa2wa_st22	organism,title,host,virus_host	clear	pending_H1
+NC_048681.1	RefSeq	COMPLETE	G134				Staphylococcus aureus subsp. aureus 16386 genotype ST22-MRSA-IVc (2B)	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage phiSa2wa_st22	organism,title,host,virus_host	clear	pending_H1
+MG029511.1	GenBank	COMPLETE	G135				Staphylococcus aureus subsp. aureus 16663 genotype ST30-MRSA-IVc (2B)	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage phiSa2wa_st30	organism,title,host,virus_host	clear	pending_H1
+NC_055047.1	RefSeq	COMPLETE	G135				Staphylococcus aureus subsp. aureus 16663 genotype ST30-MRSA-IVc (2B)	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage phiSa2wa_st30	organism,title,host,virus_host	clear	pending_H1
+MG029514.1	GenBank	COMPLETE	G136				Staphylococcus aureus subsp. aureus RNSH95 genotype ST78-MRSA-IVa (2B)	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage phiSa2wa_st78	organism,title,host,virus_host	clear	pending_H1
+NC_055048.1	RefSeq	COMPLETE	G136				Staphylococcus aureus subsp. aureus RNSH95 genotype ST78-MRSA-IVa (2B)	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage phiSa2wa_st78	organism,title,host,virus_host	clear	pending_H1
+MG029518.1	GenBank	COMPLETE	G137				Staphylococcus aureus subsp. aureus K25S genotype ST121-MSSA	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage phiSa2wa_st121mssa	organism,title,host,virus_host	clear	pending_H1
+NC_055049.1	RefSeq	COMPLETE	G137				Staphylococcus aureus subsp. aureus K25S genotype ST121-MSSA	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage phiSa2wa_st121mssa	organism,title,host,virus_host	clear	pending_H1
+MG557619.1	GenBank	COMPLETE	G138				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage HSA84	organism,title,host,virus_host	clear	pending_H1
+NC_054974.1	RefSeq	COMPLETE	G138				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage HSA84	organism,title,host,virus_host	clear	pending_H1
+MG564297.1	GenBank	COMPLETE	G139				methicillin-resistant Staphylococcus aureus spa type t223	Staphylococcus aureus	Staphylococcus	Staphylococcus phage UPMK_2	organism,title,host,virus_host	clear	pending_H1
+NC_054983.1	RefSeq	COMPLETE	G139				methicillin-resistant Staphylococcus aureus spa type t223	Staphylococcus aureus	Staphylococcus	Staphylococcus phage UPMK_2	organism,title,host,virus_host	clear	pending_H1
+MG766218.1	GenBank	COMPLETE	G140				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage vB_SauP_phiAGO1.3	organism,title,host,virus_host	clear	pending_H1
+NC_047919.1	RefSeq	COMPLETE	G140				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage vB_SauP_phiAGO1.3	organism,title,host,virus_host	clear	pending_H1
+MG770897.1	GenBank	COMPLETE	G141				Staphylococcus aureus 644	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage SH-St 15644	organism,title,host,virus_host	clear	pending_H1
+NC_055038.1	RefSeq	COMPLETE	G141				Staphylococcus aureus 644	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage SH-St 15644	organism,title,host,virus_host	clear	pending_H1
+MH028956.1	GenBank	COMPLETE	G142				Staphylococcus aureus ATCC 25923	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage phiSA_BS2	organism,title,host,virus_host	clear	pending_H1
+NC_047948.1	RefSeq	COMPLETE	G142				Staphylococcus aureus ATCC 25923	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage phiSA_BS2	organism,title,host,virus_host	clear	pending_H1
+MH078572.1	GenBank	COMPLETE	G143	genus_only		host_species_missing	Staphylococcus sp. ATCC 25923		Staphylococcus	Staphylococcus phage phiSA_BS1	organism,title,host,virus_host	ambiguous	pending_H1
+NC_047945.1	RefSeq	COMPLETE	G143	genus_only		host_species_missing	Staphylococcus sp. ATCC 25923		Staphylococcus	Staphylococcus phage phiSA_BS1	organism,title,host,virus_host	ambiguous	pending_H1
+MH107118.1	GenBank	COMPLETE	G144				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage CSA13	organism,title,host,virus_host	clear	pending_H1
+NC_048159.1	RefSeq	COMPLETE	G144				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage CSA13	organism,title,host,virus_host	clear	pending_H1
+MH384259.1	GenBank	COMPLETE	G145				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage SA1014ruMSSAST7	organism,title,host,virus_host	clear	pending_H1
+NC_048710.1	RefSeq	COMPLETE	G145				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage SA1014ruMSSAST7	organism,title,host,virus_host	clear	pending_H1
+MH384260.1	GenBank	COMPLETE	G146				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage SA780ruMSSAST101	organism,title,host,virus_host	clear	pending_H1
+NC_048711.1	RefSeq	COMPLETE	G146				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage SA780ruMSSAST101	organism,title,host,virus_host	clear	pending_H1
+MH384261.1	GenBank	COMPLETE	G147				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage SA137ruMSSAST121PVL	organism,title,host,virus_host	clear	pending_H1
+NC_055043.1	RefSeq	COMPLETE	G147				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage SA137ruMSSAST121PVL	organism,title,host,virus_host	clear	pending_H1
+MH401416.1	GenBank	COMPLETE	G148				Staphylococcus aureus Sa345	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage SA345ruMSSAST8	organism,title,host,virus_host	clear	pending_H1
+NC_048713.1	RefSeq	COMPLETE	G148				Staphylococcus aureus Sa345	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage SA345ruMSSAST8	organism,title,host,virus_host	clear	pending_H1
+MH972260.1	GenBank	COMPLETE	G149				Staphylococcus aureus subsp. aureus RN4220	Staphylococcus aureus	Staphylococcus aureus subsp. aureus RN4220	Staphylococcus phage Pabna	organism,title,host,virus_host	clear	pending_H1
+NC_048107.1	RefSeq	COMPLETE	G149				Staphylococcus aureus subsp. aureus RN4220	Staphylococcus aureus	Staphylococcus aureus subsp. aureus RN4220	Staphylococcus phage Pabna	organism,title,host,virus_host	clear	pending_H1
+MK075003.1	GenBank	COMPLETE	G150	missing_species		host_species_missing			Staphylococcus	Staphylococcus phage phiSP44-1	organism,title,virus_host	ambiguous	pending_H1
+NC_055019.1	RefSeq	COMPLETE	G150	missing_species		host_species_missing			Staphylococcus	Staphylococcus phage phiSP44-1	organism,title,virus_host	ambiguous	pending_H1
+MK211557.1	GenBank	COMPLETE	G151				Staphylococcus aureus N315	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage Henu2	organism,title,host,virus_host	clear	pending_H1
+NC_054980.1	RefSeq	COMPLETE	G151				Staphylococcus aureus N315	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage Henu2	organism,title,host,virus_host	clear	pending_H1
+MK290764.1	GenBank	COMPLETE	G152	missing_species		host_species_missing			Staphylococcus aureus	Staphylococcus phage B122	organism,title,lab_host,virus_host,virus_lab_host	ambiguous	pending_H1
+NC_054979.1	RefSeq	COMPLETE	G152	missing_species		host_species_missing			Staphylococcus aureus	Staphylococcus phage B122	organism,title,lab_host,virus_host,virus_lab_host	ambiguous	pending_H1
+MK348510.1	GenBank	COMPLETE	G153				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage vB_SauS_fPfSau02	organism,title,host,virus_host	clear	pending_H1
+NC_055039.1	RefSeq	COMPLETE	G153				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage vB_SauS_fPfSau02	organism,title,host,virus_host	clear	pending_H1
+MK450538.1	GenBank	COMPLETE	G154	missing_species		host_species_missing			Staphylococcus pseudintermedius	Staphylococcus phage vB_SpsS_QT1	organism,title,lab_host,virus_host,virus_lab_host	ambiguous	pending_H1
+NC_048192.1	RefSeq	COMPLETE	G154	missing_species		host_species_missing			Staphylococcus pseudintermedius	Staphylococcus phage vB_SpsS_QT1	organism,title,lab_host,virus_host,virus_lab_host	ambiguous	pending_H1
+MK618716.1	GenBank	COMPLETE	G155				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage Sebago	organism,title,host,virus_host	clear	pending_H1
+NC_054982.1	RefSeq	COMPLETE	G155				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage Sebago	organism,title,host,virus_host	clear	pending_H1
+MK658834.1	GenBank	PARTIAL	G156		level		Staphylococcus aureus subsp. aureus RN4220	Staphylococcus aureus	Staphylococcus aureus subsp. aureus RN4220	Staphylococcus phage Baq_Sau1	organism,title,host,virus_host	clear	pending_H1
+NC_054973.1	RefSeq	COMPLETE	G156		level		Staphylococcus aureus subsp. aureus RN4220	Staphylococcus aureus	Staphylococcus aureus subsp. aureus RN4220	Staphylococcus phage Baq_Sau1	organism,title,host,virus_host	clear	pending_H1
+MK801681.1	GenBank	COMPLETE	G157				Staphylococcus aureus KCCM 12103	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage SAP11	organism,title,host,virus_host	clear	pending_H1
+NC_055044.1	RefSeq	COMPLETE	G157				Staphylococcus aureus KCCM 12103	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage SAP11	organism,title,host,virus_host	clear	pending_H1
+MK801682.1	GenBank	COMPLETE	G158				Staphylococcus aureus KCTC 1621	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage SAP33	organism,title,host,virus_host	clear	pending_H1
+NC_054976.1	RefSeq	COMPLETE	G158				Staphylococcus aureus KCTC 1621	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage SAP33	organism,title,host,virus_host	clear	pending_H1
+MK936476.1	GenBank	COMPLETE	G159				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage SA46-CL1	organism,title,host,virus_host	clear	pending_H1
+NC_055802.1	RefSeq	COMPLETE	G159				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage SA46-CL1	organism,title,host,virus_host	clear	pending_H1
+MN028536.1	GenBank	COMPLETE	G160				Staphylococcus pseudintermedius	Staphylococcus pseudintermedius	Staphylococcus pseudintermedius	Staphylococcus phage vB_SpsM_WIS42	organism,title,host,virus_host	clear	pending_H1
+NC_055025.1	RefSeq	COMPLETE	G160				Staphylococcus pseudintermedius	Staphylococcus pseudintermedius	Staphylococcus pseudintermedius	Staphylococcus phage vB_SpsM_WIS42	organism,title,host,virus_host	clear	pending_H1
+MN098325.1	GenBank	COMPLETE	G161				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Rosenblumvirus portland	host,virus_host	clear	pending_H1
+NC_055814.1	RefSeq	COMPLETE	G161				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage Portland	organism,title,host,virus_host	clear	pending_H1
+MN904510.1	GenBank	COMPLETE	G162				Staphylococcus aureus subsp. aureus RN4220	Staphylococcus aureus	Staphylococcus aureus subsp. aureus RN4220	Staphylococcus phage vB_SauS-SAP27	organism,title,host,virus_host	clear	pending_H1
+NC_054981.1	RefSeq	COMPLETE	G162				Staphylococcus aureus subsp. aureus RN4220	Staphylococcus aureus	Staphylococcus aureus subsp. aureus RN4220	Staphylococcus phage vB_SauS-SAP27	organism,title,host,virus_host	clear	pending_H1
+MT013111.1	GenBank	COMPLETE	G163				Staphylococcus aureus subsp. aureus RN4220	Staphylococcus aureus	Staphylococcus aureus subsp. aureus RN4220	Staphylococcus phage SA75	organism,title,host,virus_host	clear	pending_H1
+NC_054975.1	RefSeq	COMPLETE	G163				Staphylococcus aureus subsp. aureus RN4220	Staphylococcus aureus	Staphylococcus aureus subsp. aureus RN4220	Staphylococcus phage SA75	organism,title,host,virus_host	clear	pending_H1
+MT596500.1	GenBank	COMPLETE	G164				Staphylococcus epidermidis F12	Staphylococcus epidermidis	Staphylococcus epidermidis	Staphylococcus phage BESEP3	organism,title,host,virus_host	clear	pending_H1
+NC_070879.1	RefSeq	COMPLETE	G164				Staphylococcus epidermidis F12	Staphylococcus epidermidis	Staphylococcus epidermidis	Staphylococcus phage BESEP3	organism,title,host,virus_host	clear	pending_H1
+MT926124.1	GenBank	COMPLETE	G165				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage Portland	organism,title,host,virus_host	clear	pending_H1
+NC_055906.1	RefSeq	COMPLETE	G165				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage vB_SauP_EBHT	organism,title,host,virus_host	clear	pending_H1
+MW363799.1	GenBank	COMPLETE	G166				Staphylococcus aureus ATCC 25923	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage LSA2366	organism,title,host,virus_host	clear	pending_H1
+NC_055916.1	RefSeq	COMPLETE	G166				Staphylococcus aureus ATCC 25923	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage LSA2366	organism,title,host,virus_host	clear	pending_H1
+MZ152915.1	GenBank	COMPLETE	G167				Staphylococcus epidermidis	Staphylococcus epidermidis	Staphylococcus epidermidis	Staphylococcus phage SeAlphi	organism,title,host,virus_host	clear	pending_H1
+NC_070880.1	RefSeq	COMPLETE	G167				Staphylococcus epidermidis	Staphylococcus epidermidis	Staphylococcus epidermidis	Staphylococcus phage SeAlphi	organism,title,host,virus_host	clear	pending_H1
+MZ359091.1	GenBank	COMPLETE	G168				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage JPL-50	organism,title,host,virus_host	clear	pending_H1
+NC_070878.1	RefSeq	COMPLETE	G168				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage JPL-50	organism,title,host,virus_host	clear	pending_H1
+NC_020199.1	RefSeq	COMPLETE	G169	missing_species		host_species_missing			Staphylococcus	Staphylococcus phage phi7401PVL	organism,title,virus_host	ambiguous	pending_H1
+PX548131.1	GenBank	COMPLETE	G169	other		unverified_title	Staphylococcus aureus (methicillin-resistant; MRSA)	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage SAP12	organism,title,host,virus_host	ambiguous	pending_H1
+ON989481.1	GenBank	COMPLETE	G170				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage phiSa2wa-st5.2	organism,title,host,virus_host	clear	pending_H1
+OP038318.1	GenBank	COMPLETE	G170				Staphylococcus aureus RPAH47 genotype ST5-MRSA-IV	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage phiSa2wa-st5.3	organism,title,host,virus_host	clear	pending_H1
+OP038319.1	GenBank	COMPLETE	G170				Staphylococcus aureus subsp. aureus strain CRGH 26 genotype ST5-MRSA-IV	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage phiSa2wa-st5.4	organism,title,host,virus_host	clear	pending_H1
+OP374154.1	GenBank	COMPLETE	G170				Staphylococcus aureus subsp. aureus 389 ST5-MRSA-IV	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage phiSa2wa-st5.5	organism,title,host,virus_host	clear	pending_H1
+OP352909.1	GenBank	PARTIAL	G171				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage RPCSa1	organism,title,host,virus_host	clear	pending_H1
+OP352910.1	GenBank	PARTIAL	G171				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage RPCSa2	organism,title,host,virus_host	clear	pending_H1
+OP374155.1	GenBank	COMPLETE	G172				Staphylococcus aureus subsp. aureus 1659 ST5-MRSA-IV	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage phiSa2wa-st5.8	organism,title,host,virus_host	clear	pending_H1
+OP374156.1	GenBank	COMPLETE	G172				Staphylococcus aureus subsp. aureus 1577,AK3(NZ) ST5-MRSA-IV	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage phiSa2wa-st5.9	organism,title,host,virus_host	clear	pending_H1
+PX278216.1	GenBank	COMPLETE	G173				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage SA1298	organism,title,host,virus_host	clear	pending_H1
+PX376716.1	GenBank	COMPLETE	G173				Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus phage 1306KAYMAS-S15	organism,title,host,virus_host	clear	pending_H1

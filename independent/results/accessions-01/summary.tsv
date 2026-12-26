@@ -1,0 +1,59 @@
+metric	value	unit	scope
+search_hits	2591	hits	both searches before deduplication
+unique_versions	2591	accessions	all search hits
+repeat_ids	0	hits	excess hits by accession.version
+extra_versions	0	accessions	excess versioned IDs per accession stem
+date_conflict	1	accessions	all
+no_virus_report	12	accessions	all
+non_phage	47	accessions	all
+bacterial_records	9	accessions	all
+other_viruses	38	accessions	all
+search_only	267	accessions	all
+phage_unresolved	7	accessions	all
+all_total	2591	accessions	all
+all_genbank	2327	accessions	all
+all_refseq	264	accessions	all
+all_host_blank	331	accessions	all
+all_no_species	463	accessions	all
+all_ambiguous	1653	accessions	all
+all_unverified	1056	accessions	all
+all_no_hash	12	accessions	all
+all_repeat_groups	237	length and hash groups	all
+all_cross_source	227	groups	all
+all_repeat_excess	259	accessions	all
+all_complete	1382	accessions	all
+all_partial	1208	accessions	all
+all_unknown	1	accessions	all
+all_minus_history	1704	nominal difference	all
+linked_total	2277	accessions	linked
+linked_genbank	2089	accessions	linked
+linked_refseq	188	accessions	linked
+linked_host_blank	226	accessions	linked
+linked_no_species	341	accessions	linked
+linked_ambiguous	1386	accessions	linked
+linked_unverified	1052	accessions	linked
+linked_no_hash	3	accessions	linked
+linked_repeat_groups	173	length and hash groups	linked
+linked_cross_source	164	groups	linked
+linked_repeat_excess	177	accessions	linked
+linked_complete	1152	accessions	linked
+linked_partial	1124	accessions	linked
+linked_unknown	1	accessions	linked
+linked_minus_history	1390	nominal difference	linked
+linked_complete_total	1152	accessions	linked_complete
+linked_complete_genbank	964	accessions	linked_complete
+linked_complete_refseq	188	accessions	linked_complete
+linked_complete_host_blank	147	accessions	linked_complete
+linked_complete_no_species	238	accessions	linked_complete
+linked_complete_ambiguous	332	accessions	linked_complete
+linked_complete_unverified	54	accessions	linked_complete
+linked_complete_no_hash	2	accessions	linked_complete
+linked_complete_repeat_groups	166	length and hash groups	linked_complete
+linked_complete_cross_source	161	groups	linked_complete
+linked_complete_repeat_excess	170	accessions	linked_complete
+linked_complete_minus_history	265	nominal difference	linked_complete
+linked_complete_fallback	2	accessions	linked_complete
+linked_virus_complete	1150	accessions	linked_complete
+linked_clear	891	accessions	linked
+linked_host_conflict	5	accessions	linked
+history	887	files	historical figure supplied by user

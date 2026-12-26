@@ -1,0 +1,5 @@
+scenario	rule	count	incomplete_or_unknown_removed	removed_by_ambiguity_rule	repeat_excess_removed	retained_ambiguous_min	retained_ambiguous_max	repeat_groups_before_collapse	repeat_groups_left	missing_hash_retained	statistical_implication	decision
+S1	All linked records	2277	0	0	0	1386	1386	173	173	3	Broad coverage. Repeated records and uneven completeness affect weighting.	pending_H1
+S2	Complete only	1152	1125	0	0	332	332	166	166	2	Removes partial and unknown records. Submission and source composition may shift.	pending_H1
+S3	Complete then count once per repeated key	982	1125	0	170	267	296	166	0	2	Reduces repeated weight. Different records may share a key. Ambiguity depends on the representative.	pending_H1
+S4	Complete then omit A01 ambiguous	820	1125	332	0	0	0	103	103	0	Favors well documented records. Repeated records may remain and host proportions may shift.	pending_H1
