@@ -1,0 +1,85 @@
+KX356063.1	ee9bd8ce0983d7de2bd025d24d089ff4	394	Pfam	PF23624	ORF68-like, C-terminal domain	337	380	6.1E-6	T	15-08-2026	IPR057110	ORF68, C-terminal	-	-
+OP297178.1	a8b374e2c52fe3a453ec345c39cd2af9	458	Pfam	PF23624	ORF68-like, C-terminal domain	337	458	1.7E-49	T	15-08-2026	IPR057110	ORF68, C-terminal	-	-
+MT080596.1	28cb1a15da509d1a9100402683216f21	463	Pfam	PF23624	ORF68-like, C-terminal domain	342	463	8.2E-49	T	15-08-2026	IPR057110	ORF68, C-terminal	-	-
+AP018375.1	a139c1cd86b16b3055ad140bcd3c139a	458	Pfam	PF23624	ORF68-like, C-terminal domain	337	458	2.7E-52	T	15-08-2026	IPR057110	ORF68, C-terminal	-	-
+OL741057.1	d50b83af0016e6a4f7e1bf326bdfb381	458	Pfam	PF23624	ORF68-like, C-terminal domain	337	458	1.1E-46	T	15-08-2026	IPR057110	ORF68, C-terminal	-	-
+PQ849840.1	0950574497a5f446e05c6e07fb453769	456	Pfam	PF23624	ORF68-like, C-terminal domain	336	456	1.1E-53	T	15-08-2026	IPR057110	ORF68, C-terminal	-	-
+KY794643.1	2c852517ae9a9b12efa09da49fad7df6	457	Pfam	PF23624	ORF68-like, C-terminal domain	337	457	6.2E-54	T	15-08-2026	IPR057110	ORF68, C-terminal	-	-
+KX011028.1	251fe7dbadc08b90157405022b481473	457	Pfam	PF23624	ORF68-like, C-terminal domain	336	457	2.1E-51	T	15-08-2026	IPR057110	ORF68, C-terminal	-	-
+CP062447.1	3db5de0838f8106a67a1c57c3517f9ed	332	ProSiteProfiles	PS51688	Intramolecular chaperone auto-processing (ICA) domain profile.	212	329	10.90722	T	15-08-2026	IPR030392	Intramolecular chaperone auto-processing domain	-	-
+MT787017.1	b76209f509c01dc1fef6e67e647a65be	458	Pfam	PF23624	ORF68-like, C-terminal domain	337	458	2.7E-50	T	15-08-2026	IPR057110	ORF68, C-terminal	-	-
+NC_031046.1	63f7979bfdc1bfeb3634e1547e2584cb	640	Pfam	PF21311	Phage 5-bladed beta propeller receptor binding platform domain	172	423	7.5E-74	T	15-08-2026	IPR048799	P68 RBP/TagC-like, beta-propeller	-	-
+PQ110032.1	915d9ba6fe92fcaf41e1bd7debdd9483	640	Pfam	PF21311	Phage 5-bladed beta propeller receptor binding platform domain	172	423	3.4E-74	T	15-08-2026	IPR048799	P68 RBP/TagC-like, beta-propeller	-	-
+PV069682.1	3d52c31e2163fe5f7ab5212a64036fbc	636	Pfam	PF21311	Phage 5-bladed beta propeller receptor binding platform domain	163	420	4.1E-110	T	15-08-2026	IPR048799	P68 RBP/TagC-like, beta-propeller	-	-
+PQ046924.1	ce7109b1882ee3d3ab991feea807aa0c	458	Pfam	PF23624	ORF68-like, C-terminal domain	337	458	2.5E-52	T	15-08-2026	IPR057110	ORF68, C-terminal	-	-
+NC_055040.1	504912b91b4e9d8df94d01eacc7725c8	259	Pfam	PF21311	Phage 5-bladed beta propeller receptor binding platform domain	2	167	4.1E-43	T	15-08-2026	IPR048799	P68 RBP/TagC-like, beta-propeller	-	-
+NC_011614.1	53ecdb71184d342ee71ce95e93b504ea	636	Pfam	PF21311	Phage 5-bladed beta propeller receptor binding platform domain	163	420	1.2E-111	T	15-08-2026	IPR048799	P68 RBP/TagC-like, beta-propeller	-	-
+PZ517020.1	6f495c44cf7bc17169b28ab242137c96	458	Pfam	PF23624	ORF68-like, C-terminal domain	337	458	3.3E-51	T	15-08-2026	IPR057110	ORF68, C-terminal	-	-
+KX532239.1	85808caa437acd1c9ad4b1b3d69bced2	454	Pfam	PF23624	ORF68-like, C-terminal domain	337	454	1.0E-54	T	15-08-2026	IPR057110	ORF68, C-terminal	-	-
+NC_026016.1	27e8276c11585f4747fb3a2bc943ee89	502	ProSiteProfiles	PS51688	Intramolecular chaperone auto-processing (ICA) domain profile.	382	499	10.90722	T	15-08-2026	IPR030392	Intramolecular chaperone auto-processing domain	-	-
+CP062430.1	1e5606c7b51bbe965639392c6ad5366d	1224	Coils	Coil	Coil	632	662	-	T	15-08-2026	-	-	-	-
+CP062430.1	1e5606c7b51bbe965639392c6ad5366d	1224	ProSiteProfiles	PS51688	Intramolecular chaperone auto-processing (ICA) domain profile.	1105	1222	11.209696	T	15-08-2026	IPR030392	Intramolecular chaperone auto-processing domain	-	-
+CP062430.1	1e5606c7b51bbe965639392c6ad5366d	1224	Pfam	PF06605	Prophage endopeptidase tail	150	296	1.1E-10	T	15-08-2026	IPR010572	Tail spike domain	-	-
+CP062430.1	1e5606c7b51bbe965639392c6ad5366d	1224	Coils	Coil	Coil	670	708	-	T	15-08-2026	-	-	-	-
+CP062430.1	1e5606c7b51bbe965639392c6ad5366d	1224	NCBIfam	TIGR01665	phage tail spike protein	1	300	1.3E-86	T	15-08-2026	IPR007119	Phage tail spike protein, N-terminal domain	-	-
+MK764384.1	c8606bd214fcd6fb628dac2435cc8d84	646	Pfam	PF21311	Phage 5-bladed beta propeller receptor binding platform domain	172	424	2.1E-97	T	15-08-2026	IPR048799	P68 RBP/TagC-like, beta-propeller	-	-
+MK764384.1	c8606bd214fcd6fb628dac2435cc8d84	646	CDD	cd19958	pyocin_knob	462	523	1.69123E-5	T	15-08-2026	-	-	-	-
+NC_007065.1	aa7749015033bb87effcb67fa1da6d54	632	Pfam	PF21311	Phage 5-bladed beta propeller receptor binding platform domain	159	416	5.3E-112	T	15-08-2026	IPR048799	P68 RBP/TagC-like, beta-propeller	-	-
+NC_055042.1	0d2ac2d65557c8bff0de6432a53bee5c	368	Pfam	PF21311	Phage 5-bladed beta propeller receptor binding platform domain	20	149	1.4E-38	T	15-08-2026	IPR048799	P68 RBP/TagC-like, beta-propeller	-	-
+MW147366.1	f13724f68562ff1302c74fb7a801bf92	1153	Pfam	PF06605	Prophage endopeptidase tail	150	296	1.4E-8	T	15-08-2026	IPR010572	Tail spike domain	-	-
+MW147366.1	f13724f68562ff1302c74fb7a801bf92	1153	ProSiteProfiles	PS51688	Intramolecular chaperone auto-processing (ICA) domain profile.	1032	1149	10.90722	T	15-08-2026	IPR030392	Intramolecular chaperone auto-processing domain	-	-
+MW147366.1	f13724f68562ff1302c74fb7a801bf92	1153	NCBIfam	TIGR01665	phage tail spike protein	1	300	5.9E-83	T	15-08-2026	IPR007119	Phage tail spike protein, N-terminal domain	-	-
+NC_007061.1	99e6f18e0a59f31989079417782d43bd	632	Pfam	PF21311	Phage 5-bladed beta propeller receptor binding platform domain	159	416	5.5E-115	T	15-08-2026	IPR048799	P68 RBP/TagC-like, beta-propeller	-	-
+OL436245.1	84ccdf834e27e057f4e5e072d9950500	466	Pfam	PF23624	ORF68-like, C-terminal domain	341	462	1.3E-52	T	15-08-2026	IPR057110	ORF68, C-terminal	-	-
+OP940114.1	3ecf1f44423abdaebc3c2dc0261b50e2	454	Pfam	PF23624	ORF68-like, C-terminal domain	337	453	6.9E-53	T	15-08-2026	IPR057110	ORF68, C-terminal	-	-
+PQ516279.1	a86ac22d2bf7519da38d13461605185e	227	Pfam	PF23624	ORF68-like, C-terminal domain	106	227	3.1E-52	T	15-08-2026	IPR057110	ORF68, C-terminal	-	-
+MN091625.1	0a4213e3fe91f315513f3d8f584295ab	458	Pfam	PF23624	ORF68-like, C-terminal domain	337	458	1.5E-48	T	15-08-2026	IPR057110	ORF68, C-terminal	-	-
+OR259390.1	0d2c3cab32a839710d3809c032cf5380	192	Phobius	CYTOPLASMIC_DOMAIN	Region of a membrane-bound protein predicted to be outside the membrane, in the cytoplasm.	82	168	-	T	15-08-2026	-	-	-	-
+OR259390.1	0d2c3cab32a839710d3809c032cf5380	192	Phobius	TRANSMEMBRANE	Region of a membrane-bound protein predicted to be embedded in the membrane.	169	188	-	T	15-08-2026	-	-	-	-
+OR259390.1	0d2c3cab32a839710d3809c032cf5380	192	Pfam	PF21311	Phage 5-bladed beta propeller receptor binding platform domain	1	107	7.8E-27	T	15-08-2026	IPR048799	P68 RBP/TagC-like, beta-propeller	-	-
+OR259390.1	0d2c3cab32a839710d3809c032cf5380	192	Phobius	NON_CYTOPLASMIC_DOMAIN	Region of a membrane-bound protein predicted to be outside the membrane, in the extracellular region.	1	62	-	T	15-08-2026	-	-	-	-
+OR259390.1	0d2c3cab32a839710d3809c032cf5380	192	TMHMM	TMhelix	Region of a membrane-bound protein predicted to be embedded in the membrane.	172	189	-	T	15-08-2026	-	-	-	-
+OR259390.1	0d2c3cab32a839710d3809c032cf5380	192	Phobius	NON_CYTOPLASMIC_DOMAIN	Region of a membrane-bound protein predicted to be outside the membrane, in the extracellular region.	189	192	-	T	15-08-2026	-	-	-	-
+OR259390.1	0d2c3cab32a839710d3809c032cf5380	192	TMHMM	TMhelix	Region of a membrane-bound protein predicted to be embedded in the membrane.	62	81	-	T	15-08-2026	-	-	-	-
+OR259390.1	0d2c3cab32a839710d3809c032cf5380	192	Phobius	TRANSMEMBRANE	Region of a membrane-bound protein predicted to be embedded in the membrane.	63	81	-	T	15-08-2026	-	-	-	-
+OM850391.1	8f5896296995655050629737d4ca5e85	463	Pfam	PF23624	ORF68-like, C-terminal domain	342	463	1.0E-49	T	15-08-2026	IPR057110	ORF68, C-terminal	-	-
+OM850391.1	8f5896296995655050629737d4ca5e85	463	Coils	Coil	Coil	14	34	-	T	15-08-2026	-	-	-	-
+LC648442.1	56c13bc63946b8cf97c5e477d69cd0c1	460	Pfam	PF23624	ORF68-like, C-terminal domain	339	460	5.2E-50	T	15-08-2026	IPR057110	ORF68, C-terminal	-	-
+OR885926.1	503f9aef7b29fa737d011540cac92a84	455	Pfam	PF23624	ORF68-like, C-terminal domain	334	455	1.5E-51	T	15-08-2026	IPR057110	ORF68, C-terminal	-	-
+NC_054981.1	e9c3d5f2236cb05a0277a8cc8eb7b521	632	Pfam	PF21311	Phage 5-bladed beta propeller receptor binding platform domain	159	416	1.3E-111	T	15-08-2026	IPR048799	P68 RBP/TagC-like, beta-propeller	-	-
+KX356061.1	cd38969d5bbb5a447a532589373a0eb5	454	Pfam	PF23624	ORF68-like, C-terminal domain	337	454	1.7E-54	T	15-08-2026	IPR057110	ORF68, C-terminal	-	-
+MT080582.1	3e069bac90ff1609f63ce7528a807c77	458	Coils	Coil	Coil	14	34	-	T	15-08-2026	-	-	-	-
+MT080582.1	3e069bac90ff1609f63ce7528a807c77	458	Pfam	PF23624	ORF68-like, C-terminal domain	337	458	1.1E-50	T	15-08-2026	IPR057110	ORF68, C-terminal	-	-
+NC_023499.1	a67a9c46ecfa8f13ed1d345fe64d319b	1190	Coils	Coil	Coil	638	669	-	T	15-08-2026	-	-	-	-
+NC_023499.1	a67a9c46ecfa8f13ed1d345fe64d319b	1190	ProSiteProfiles	PS51688	Intramolecular chaperone auto-processing (ICA) domain profile.	1069	1186	10.847911	T	15-08-2026	IPR030392	Intramolecular chaperone auto-processing domain	-	-
+NC_023499.1	a67a9c46ecfa8f13ed1d345fe64d319b	1190	NCBIfam	TIGR01665	phage tail spike protein	1	300	1.5E-87	T	15-08-2026	IPR007119	Phage tail spike protein, N-terminal domain	-	-
+NC_023499.1	a67a9c46ecfa8f13ed1d345fe64d319b	1190	Pfam	PF06605	Prophage endopeptidase tail	150	296	5.7E-11	T	15-08-2026	IPR010572	Tail spike domain	-	-
+OQ129425.1	2a9433f1884785ef83acd27ac1887668	458	Pfam	PF23624	ORF68-like, C-terminal domain	337	458	3.0E-51	T	15-08-2026	IPR057110	ORF68, C-terminal	-	-
+NC_048657.1	d73db20ecd59dc51b00a76ef95102a04	1224	Coils	Coil	Coil	632	662	-	T	15-08-2026	-	-	-	-
+NC_048657.1	d73db20ecd59dc51b00a76ef95102a04	1224	ProSiteProfiles	PS51688	Intramolecular chaperone auto-processing (ICA) domain profile.	1105	1222	11.209696	T	15-08-2026	IPR030392	Intramolecular chaperone auto-processing domain	-	-
+NC_048657.1	d73db20ecd59dc51b00a76ef95102a04	1224	NCBIfam	TIGR01665	phage tail spike protein	1	300	1.6E-87	T	15-08-2026	IPR007119	Phage tail spike protein, N-terminal domain	-	-
+NC_048657.1	d73db20ecd59dc51b00a76ef95102a04	1224	Pfam	PF06605	Prophage endopeptidase tail	150	296	5.9E-11	T	15-08-2026	IPR010572	Tail spike domain	-	-
+NC_048657.1	d73db20ecd59dc51b00a76ef95102a04	1224	Coils	Coil	Coil	670	708	-	T	15-08-2026	-	-	-	-
+OP902294.1	6b91643b35a2ef55665c70c68579a1cc	458	Pfam	PF23624	ORF68-like, C-terminal domain	337	458	1.3E-51	T	15-08-2026	IPR057110	ORF68, C-terminal	-	-
+CP062427.1	39375a936805616e688de99ef1be08a5	636	Pfam	PF21311	Phage 5-bladed beta propeller receptor binding platform domain	163	420	4.7E-115	T	15-08-2026	IPR048799	P68 RBP/TagC-like, beta-propeller	-	-
+MZ417319.1	b6de27380305042385ebfa6b0c1b7bca	458	Pfam	PF23624	ORF68-like, C-terminal domain	337	458	1.3E-51	T	15-08-2026	IPR057110	ORF68, C-terminal	-	-
+NC_047945.1	7102f86cba4d16ecef876d657cd81288	465	Pfam	PF23624	ORF68-like, C-terminal domain	341	462	9.0E-55	T	15-08-2026	IPR057110	ORF68, C-terminal	-	-
+NC_028821.1	d11a331039f23380b96e3b14d7cf56e5	282	Gene3D	G3DSA:3.30.110.190	-	106	237	2.5E-8	T	15-08-2026	-	-	-	-
+NC_028821.1	d11a331039f23380b96e3b14d7cf56e5	282	Pfam	PF14337	Abortive infection alpha	45	281	3.0E-41	T	15-08-2026	IPR025506	Abortive infection alpha	-	-
+NC_047788.1	69b096efd0fed05b1ab4f459babc13d0	647	Pfam	PF21311	Phage 5-bladed beta propeller receptor binding platform domain	172	424	2.7E-97	T	15-08-2026	IPR048799	P68 RBP/TagC-like, beta-propeller	-	-
+NC_047788.1	69b096efd0fed05b1ab4f459babc13d0	647	CDD	cd19958	pyocin_knob	462	523	2.50671E-5	T	15-08-2026	-	-	-	-
+NC_007048.1	0f250b17f30f51dd093167d3986e2808	636	Pfam	PF21311	Phage 5-bladed beta propeller receptor binding platform domain	163	420	4.6E-109	T	15-08-2026	IPR048799	P68 RBP/TagC-like, beta-propeller	-	-
+OR944503.1	bc6a8f89d7878592e4a29df8eaa465dc	646	Coils	Coil	Coil	124	144	-	T	15-08-2026	-	-	-	-
+OR944503.1	bc6a8f89d7878592e4a29df8eaa465dc	646	CDD	cd19958	pyocin_knob	462	523	3.56116E-5	T	15-08-2026	-	-	-	-
+OR944503.1	bc6a8f89d7878592e4a29df8eaa465dc	646	Pfam	PF21311	Phage 5-bladed beta propeller receptor binding platform domain	172	424	1.7E-95	T	15-08-2026	IPR048799	P68 RBP/TagC-like, beta-propeller	-	-
+PP034388.1	e2fc725463dae72a3af40904ee2eb0c3	458	Pfam	PF23624	ORF68-like, C-terminal domain	337	458	3.9E-46	T	15-08-2026	IPR057110	ORF68, C-terminal	-	-
+PX570625.1	e474f454e40dd34033561104754c3cab	465	Pfam	PF23624	ORF68-like, C-terminal domain	341	462	1.9E-51	T	15-08-2026	IPR057110	ORF68, C-terminal	-	-
+CP062442.1	682caf44b994ca38c2c7081cccf28e23	636	Coils	Coil	Coil	119	139	-	T	15-08-2026	-	-	-	-
+CP062442.1	682caf44b994ca38c2c7081cccf28e23	636	Pfam	PF21311	Phage 5-bladed beta propeller receptor binding platform domain	160	417	2.0E-75	T	15-08-2026	IPR048799	P68 RBP/TagC-like, beta-propeller	-	-
+LC557520.1	85ff22bddb7bc073a607392c8a1c1142	466	Pfam	PF23624	ORF68-like, C-terminal domain	341	462	1.2E-50	T	15-08-2026	IPR057110	ORF68, C-terminal	-	-
+PV069681.1	2c3507e735f91b24254dd4a9cb99662b	632	Pfam	PF21311	Phage 5-bladed beta propeller receptor binding platform domain	159	416	1.1E-110	T	15-08-2026	IPR048799	P68 RBP/TagC-like, beta-propeller	-	-
+PV200781.1	329d308d0cf4628870406e6abd9fd25e	1226	Coils	Coil	Coil	632	659	-	T	15-08-2026	-	-	-	-
+PV200781.1	329d308d0cf4628870406e6abd9fd25e	1226	ProSiteProfiles	PS51688	Intramolecular chaperone auto-processing (ICA) domain profile.	1105	1222	10.90722	T	15-08-2026	IPR030392	Intramolecular chaperone auto-processing domain	-	-
+PV200781.1	329d308d0cf4628870406e6abd9fd25e	1226	Pfam	PF06605	Prophage endopeptidase tail	150	296	5.9E-11	T	15-08-2026	IPR010572	Tail spike domain	-	-
+PV200781.1	329d308d0cf4628870406e6abd9fd25e	1226	NCBIfam	TIGR01665	phage tail spike protein	1	300	1.6E-87	T	15-08-2026	IPR007119	Phage tail spike protein, N-terminal domain	-	-
+PV200781.1	329d308d0cf4628870406e6abd9fd25e	1226	Coils	Coil	Coil	670	708	-	T	15-08-2026	-	-	-	-
